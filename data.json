@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T16:15",
+ "generated_at": "2026-12-01T19:52",
  "data_as_of": "2026-12-01",
  "vnstock_tier": "free",
  "capital_vnd": 100000000.0,
@@ -88,6 +88,38 @@
    "red_flag_worst": "UNKNOWN (statements unavailable)",
    "flags": [],
    "statements_checked": false,
+   "breakout": {
+    "checks": [
+     {
+      "key": "liquidity",
+      "ok": true,
+      "value": "20.4 bn/session",
+      "need": ">= 20 bn (or > 500k shares)"
+     },
+     {
+      "key": "thrust",
+      "ok": false,
+      "value": "close 23,300 vs 20d high 24,500, day -0.9%, no up body",
+      "need": "close > 20-50d high, >= +3%, wick <= 1/3 body"
+     },
+     {
+      "key": "volume",
+      "ok": false,
+      "value": "0.3x 20d avg",
+      "need": ">= 1.5x"
+     },
+     {
+      "key": "trend",
+      "ok": false,
+      "value": "MA20 23,292, MA50 22,412, RSI 53",
+      "need": "close > MA20 & MA50, RSI 55-72"
+     }
+    ],
+    "passed": 1,
+    "all": false,
+    "above_50d_high": false,
+    "date": "2026-12-01"
+   },
    "fundamentals": {
     "latest_quarter": null,
     "npat_latest_bn": null,
@@ -410,6 +442,38 @@
     }
    ],
    "statements_checked": false,
+   "breakout": {
+    "checks": [
+     {
+      "key": "liquidity",
+      "ok": true,
+      "value": "132.6 bn/session",
+      "need": ">= 20 bn (or > 500k shares)"
+     },
+     {
+      "key": "thrust",
+      "ok": false,
+      "value": "close 16,350 vs 20d high 16,650, day +1.2%, upper wick 33% of body",
+      "need": "close > 20-50d high, >= +3%, wick <= 1/3 body"
+     },
+     {
+      "key": "volume",
+      "ok": false,
+      "value": "1.1x 20d avg",
+      "need": ">= 1.5x"
+     },
+     {
+      "key": "trend",
+      "ok": false,
+      "value": "MA20 16,358, MA50 15,405, RSI 59",
+      "need": "close > MA20 & MA50, RSI 55-72"
+     }
+    ],
+    "passed": 1,
+    "all": false,
+    "above_50d_high": false,
+    "date": "2026-12-01"
+   },
    "fundamentals": {
     "latest_quarter": null,
     "npat_latest_bn": null,
@@ -611,7 +675,15 @@
     "downgraded": false
    },
    "expert_calls": [],
-   "news": [],
+   "news": [
+    {
+     "date": "2026-12-01",
+     "source": "VnExpress",
+     "title": "MSB tiếp tục được Moody's đánh giá triển vọng tín nhiệm ổn định",
+     "link": "https://vnexpress.net/msb-tiep-tuc-duoc-moody-s-danh-gia-trien-vong-tin-nhiem-on-dinh-5151157.html",
+     "tone": "neutral"
+    }
+   ],
    "foreign": {
     "label": "STRONG_DISTRIBUTION",
     "score_adj": 0,
@@ -705,6 +777,38 @@
     }
    ],
    "statements_checked": false,
+   "breakout": {
+    "checks": [
+     {
+      "key": "liquidity",
+      "ok": true,
+      "value": "131.7 bn/session",
+      "need": ">= 20 bn (or > 500k shares)"
+     },
+     {
+      "key": "thrust",
+      "ok": false,
+      "value": "close 12,350 vs 20d high 13,900, day -2.0%, no up body",
+      "need": "close > 20-50d high, >= +3%, wick <= 1/3 body"
+     },
+     {
+      "key": "volume",
+      "ok": false,
+      "value": "0.4x 20d avg",
+      "need": ">= 1.5x"
+     },
+     {
+      "key": "trend",
+      "ok": false,
+      "value": "MA20 13,078, MA50 12,069, RSI 46",
+      "need": "close > MA20 & MA50, RSI 55-72"
+     }
+    ],
+    "passed": 1,
+    "all": false,
+    "above_50d_high": false,
+    "date": "2026-12-01"
+   },
    "fundamentals": {
     "latest_quarter": null,
     "npat_latest_bn": null,
@@ -998,6 +1102,38 @@
    "red_flag_worst": "UNKNOWN (statements unavailable)",
    "flags": [],
    "statements_checked": false,
+   "breakout": {
+    "checks": [
+     {
+      "key": "liquidity",
+      "ok": true,
+      "value": "61.0 bn/session",
+      "need": ">= 20 bn (or > 500k shares)"
+     },
+     {
+      "key": "thrust",
+      "ok": false,
+      "value": "close 66,400 vs 20d high 76,000, day -3.1%, no up body",
+      "need": "close > 20-50d high, >= +3%, wick <= 1/3 body"
+     },
+     {
+      "key": "volume",
+      "ok": false,
+      "value": "0.8x 20d avg",
+      "need": ">= 1.5x"
+     },
+     {
+      "key": "trend",
+      "ok": false,
+      "value": "MA20 70,425, MA50 65,544, RSI 44",
+      "need": "close > MA20 & MA50, RSI 55-72"
+     }
+    ],
+    "passed": 1,
+    "all": false,
+    "above_50d_high": false,
+    "date": "2026-12-01"
+   },
    "fundamentals": {
     "latest_quarter": null,
     "npat_latest_bn": null,
@@ -1284,6 +1420,38 @@
    "red_flag_worst": "UNKNOWN (statements unavailable)",
    "flags": [],
    "statements_checked": false,
+   "breakout": {
+    "checks": [
+     {
+      "key": "liquidity",
+      "ok": true,
+      "value": "54.5 bn/session",
+      "need": ">= 20 bn (or > 500k shares)"
+     },
+     {
+      "key": "thrust",
+      "ok": false,
+      "value": "close 95,300 vs 20d high 97,500, day +0.0%, upper wick 8% of body",
+      "need": "close > 20-50d high, >= +3%, wick <= 1/3 body"
+     },
+     {
+      "key": "volume",
+      "ok": false,
+      "value": "0.6x 20d avg",
+      "need": ">= 1.5x"
+     },
+     {
+      "key": "trend",
+      "ok": true,
+      "value": "MA20 93,975, MA50 86,600, RSI 66",
+      "need": "close > MA20 & MA50, RSI 55-72"
+     }
+    ],
+    "passed": 2,
+    "all": false,
+    "above_50d_high": false,
+    "date": "2026-12-01"
+   },
    "fundamentals": {
     "latest_quarter": null,
     "npat_latest_bn": null,
@@ -1572,6 +1740,38 @@
     }
    ],
    "statements_checked": false,
+   "breakout": {
+    "checks": [
+     {
+      "key": "liquidity",
+      "ok": true,
+      "value": "36.6 bn/session",
+      "need": ">= 20 bn (or > 500k shares)"
+     },
+     {
+      "key": "thrust",
+      "ok": false,
+      "value": "close 16,500 vs 20d high 17,250, day +0.6%, no up body",
+      "need": "close > 20-50d high, >= +3%, wick <= 1/3 body"
+     },
+     {
+      "key": "volume",
+      "ok": false,
+      "value": "0.5x 20d avg",
+      "need": ">= 1.5x"
+     },
+     {
+      "key": "trend",
+      "ok": true,
+      "value": "MA20 16,140, MA50 15,840, RSI 55",
+      "need": "close > MA20 & MA50, RSI 55-72"
+     }
+    ],
+    "passed": 2,
+    "all": false,
+    "above_50d_high": false,
+    "date": "2026-12-01"
+   },
    "fundamentals": {
     "latest_quarter": null,
     "npat_latest_bn": null,
@@ -1861,6 +2061,38 @@
     }
    ],
    "statements_checked": false,
+   "breakout": {
+    "checks": [
+     {
+      "key": "liquidity",
+      "ok": true,
+      "value": "117.2 bn/session",
+      "need": ">= 20 bn (or > 500k shares)"
+     },
+     {
+      "key": "thrust",
+      "ok": false,
+      "value": "close 13,250 vs 20d high 13,850, day -0.4%, no up body",
+      "need": "close > 20-50d high, >= +3%, wick <= 1/3 body"
+     },
+     {
+      "key": "volume",
+      "ok": false,
+      "value": "0.7x 20d avg",
+      "need": ">= 1.5x"
+     },
+     {
+      "key": "trend",
+      "ok": true,
+      "value": "MA20 12,950, MA50 12,696, RSI 56",
+      "need": "close > MA20 & MA50, RSI 55-72"
+     }
+    ],
+    "passed": 2,
+    "all": false,
+    "above_50d_high": false,
+    "date": "2026-12-01"
+   },
    "fundamentals": {
     "latest_quarter": null,
     "npat_latest_bn": null,
@@ -2151,6 +2383,38 @@
    "red_flag_worst": "UNKNOWN (statements unavailable)",
    "flags": [],
    "statements_checked": false,
+   "breakout": {
+    "checks": [
+     {
+      "key": "liquidity",
+      "ok": true,
+      "value": "180.9 bn/session",
+      "need": ">= 20 bn (or > 500k shares)"
+     },
+     {
+      "key": "thrust",
+      "ok": false,
+      "value": "close 71,400 vs 20d high 73,000, day +4.2%, upper wick 19% of body",
+      "need": "close > 20-50d high, >= +3%, wick <= 1/3 body"
+     },
+     {
+      "key": "volume",
+      "ok": true,
+      "value": "2.2x 20d avg",
+      "need": ">= 1.5x"
+     },
+     {
+      "key": "trend",
+      "ok": true,
+      "value": "MA20 69,500, MA50 68,872, RSI 58",
+      "need": "close > MA20 & MA50, RSI 55-72"
+     }
+    ],
+    "passed": 3,
+    "all": false,
+    "above_50d_high": false,
+    "date": "2026-12-01"
+   },
    "fundamentals": {
     "latest_quarter": null,
     "npat_latest_bn": null,
@@ -2468,6 +2732,38 @@
     }
    ],
    "statements_checked": false,
+   "breakout": {
+    "checks": [
+     {
+      "key": "liquidity",
+      "ok": true,
+      "value": "44.8 bn/session",
+      "need": ">= 20 bn (or > 500k shares)"
+     },
+     {
+      "key": "thrust",
+      "ok": false,
+      "value": "close 150,900 vs 20d high 151,000, day +2.0%, upper wick 0% of body",
+      "need": "close > 20-50d high, >= +3%, wick <= 1/3 body"
+     },
+     {
+      "key": "volume",
+      "ok": false,
+      "value": "1.0x 20d avg",
+      "need": ">= 1.5x"
+     },
+     {
+      "key": "trend",
+      "ok": true,
+      "value": "MA20 145,820, MA50 145,520, RSI 58",
+      "need": "close > MA20 & MA50, RSI 55-72"
+     }
+    ],
+    "passed": 2,
+    "all": false,
+    "above_50d_high": false,
+    "date": "2026-12-01"
+   },
    "fundamentals": {
     "latest_quarter": null,
     "npat_latest_bn": null,
@@ -2744,6 +3040,38 @@
    "red_flag_worst": "UNKNOWN (statements unavailable)",
    "flags": [],
    "statements_checked": false,
+   "breakout": {
+    "checks": [
+     {
+      "key": "liquidity",
+      "ok": true,
+      "value": "30.9 bn/session",
+      "need": ">= 20 bn (or > 500k shares)"
+     },
+     {
+      "key": "thrust",
+      "ok": false,
+      "value": "close 23,900 vs 20d high 23,800, day +0.8%, upper wick 0% of body",
+      "need": "close > 20-50d high, >= +3%, wick <= 1/3 body"
+     },
+     {
+      "key": "volume",
+      "ok": false,
+      "value": "0.6x 20d avg",
+      "need": ">= 1.5x"
+     },
+     {
+      "key": "trend",
+      "ok": true,
+      "value": "MA20 23,425, MA50 23,332, RSI 61",
+      "need": "close > MA20 & MA50, RSI 55-72"
+     }
+    ],
+    "passed": 2,
+    "all": false,
+    "above_50d_high": false,
+    "date": "2026-12-01"
+   },
    "fundamentals": {
     "latest_quarter": null,
     "npat_latest_bn": null,
@@ -3051,6 +3379,16 @@
       "2026-30",
       "2025-51"
      ]
+    },
+    "rise3": {
+     "n": 202,
+     "up_pct": 61.9,
+     "avg_pct": 1.02
+    },
+    "rise3_recent": {
+     "n": 101,
+     "up_pct": 53.5,
+     "avg_pct": -0.01
     }
    },
    "PANIC_MARKET": {
@@ -3114,6 +3452,16 @@
       "2026-30",
       "2025-51"
      ]
+    },
+    "rise3": {
+     "n": 107,
+     "up_pct": 71.0,
+     "avg_pct": 2.71
+    },
+    "rise3_recent": {
+     "n": 53,
+     "up_pct": 64.2,
+     "avg_pct": 1.7
     }
    },
    "PANIC_STOCK_ONLY": {
@@ -3177,6 +3525,16 @@
       "2026-41",
       "2026-40"
      ]
+    },
+    "rise3": {
+     "n": 67,
+     "up_pct": 43.3,
+     "avg_pct": -1.93
+    },
+    "rise3_recent": {
+     "n": 31,
+     "up_pct": 35.5,
+     "avg_pct": -2.76
     }
    },
    "OVERSOLD_FIRST_UP": {
@@ -3240,6 +3598,16 @@
       "2026-30",
       "2025-51"
      ]
+    },
+    "rise3": {
+     "n": 538,
+     "up_pct": 49.4,
+     "avg_pct": -0.06
+    },
+    "rise3_recent": {
+     "n": 242,
+     "up_pct": 46.7,
+     "avg_pct": -0.14
     }
    },
    "OVERSOLD_CONFIRMED": {
@@ -3303,6 +3671,16 @@
       "2026-31",
       "2025-51"
      ]
+    },
+    "rise3": {
+     "n": 365,
+     "up_pct": 52.1,
+     "avg_pct": 0.6
+    },
+    "rise3_recent": {
+     "n": 140,
+     "up_pct": 57.1,
+     "avg_pct": 1.39
     }
    },
    "TOP_SCORE": {
@@ -3366,6 +3744,16 @@
       "2026-46",
       "2026-04"
      ]
+    },
+    "rise3": {
+     "n": 1181,
+     "up_pct": 44.8,
+     "avg_pct": -0.08
+    },
+    "rise3_recent": {
+     "n": 462,
+     "up_pct": 41.6,
+     "avg_pct": -0.49
     }
    },
    "TOP_SCORE_LIMIT": {
@@ -3430,6 +3818,16 @@
       "2026-46",
       "2026-04"
      ]
+    },
+    "rise3": {
+     "n": 1171,
+     "up_pct": 44.8,
+     "avg_pct": -0.08
+    },
+    "rise3_recent": {
+     "n": 456,
+     "up_pct": 41.2,
+     "avg_pct": -0.51
     }
    },
    "TREND_NO_SUPPLY": {
@@ -3493,6 +3891,16 @@
       "2026-46",
       "2026-35"
      ]
+    },
+    "rise3": {
+     "n": 889,
+     "up_pct": 43.5,
+     "avg_pct": 0.02
+    },
+    "rise3_recent": {
+     "n": 290,
+     "up_pct": 42.4,
+     "avg_pct": -0.24
     }
    },
    "TREND_NO_SUPPLY_LIMIT": {
@@ -3557,6 +3965,162 @@
       "2026-46",
       "2026-35"
      ]
+    },
+    "rise3": {
+     "n": 885,
+     "up_pct": 43.6,
+     "avg_pct": 0.03
+    },
+    "rise3_recent": {
+     "n": 290,
+     "up_pct": 42.8,
+     "avg_pct": -0.21
+    }
+   },
+   "BREAKOUT_DOC": {
+    "label": "Filtering.docx breakout T+2.5 (all 4 conditions)",
+    "stop7": {
+     "n": 493,
+     "target_pct": 36.5,
+     "stop_pct": 33.5,
+     "avg_ret_pct": -0.73,
+     "median_ret_pct": -1.16,
+     "positive_pct": 45.2,
+     "distinct_weeks": 111,
+     "top3_weeks_share_pct": 10.8,
+     "top_weeks": [
+      "2026-03",
+      "2026-02",
+      "2024-34"
+     ]
+    },
+    "stop7_recent": {
+     "n": 214,
+     "target_pct": 40.2,
+     "stop_pct": 36.9,
+     "avg_ret_pct": -0.49,
+     "median_ret_pct": -1.16,
+     "positive_pct": 46.3,
+     "distinct_weeks": 45,
+     "top3_weeks_share_pct": 23.8,
+     "top_weeks": [
+      "2026-03",
+      "2026-02",
+      "2026-10"
+     ]
+    },
+    "stop3": {
+     "n": 493,
+     "target_pct": 30.2,
+     "stop_pct": 60.9,
+     "avg_ret_pct": -0.5,
+     "median_ret_pct": -3.0,
+     "positive_pct": 35.5,
+     "distinct_weeks": 111,
+     "top3_weeks_share_pct": 10.8,
+     "top_weeks": [
+      "2026-03",
+      "2026-02",
+      "2024-34"
+     ]
+    },
+    "stop3_recent": {
+     "n": 214,
+     "target_pct": 32.2,
+     "stop_pct": 62.1,
+     "avg_ret_pct": -0.16,
+     "median_ret_pct": -3.0,
+     "positive_pct": 35.5,
+     "distinct_weeks": 45,
+     "top3_weeks_share_pct": 23.8,
+     "top_weeks": [
+      "2026-03",
+      "2026-02",
+      "2026-10"
+     ]
+    },
+    "rise3": {
+     "n": 493,
+     "up_pct": 40.4,
+     "avg_pct": -0.32
+    },
+    "rise3_recent": {
+     "n": 214,
+     "up_pct": 38.8,
+     "avg_pct": -0.39
+    }
+   },
+   "BREAKOUT_DOC_50D": {
+    "label": "  ↳ same, above the 50-session high",
+    "stop7": {
+     "n": 257,
+     "target_pct": 40.5,
+     "stop_pct": 33.5,
+     "avg_ret_pct": -0.28,
+     "median_ret_pct": -0.89,
+     "positive_pct": 48.2,
+     "distinct_weeks": 90,
+     "top3_weeks_share_pct": 12.5,
+     "top_weeks": [
+      "2025-33",
+      "2026-10",
+      "2026-02"
+     ]
+    },
+    "stop7_recent": {
+     "n": 90,
+     "target_pct": 48.9,
+     "stop_pct": 34.4,
+     "avg_ret_pct": 0.63,
+     "median_ret_pct": 3.32,
+     "positive_pct": 52.2,
+     "distinct_weeks": 33,
+     "top3_weeks_share_pct": 31.1,
+     "top_weeks": [
+      "2026-10",
+      "2026-02",
+      "2026-03"
+     ]
+    },
+    "stop3": {
+     "n": 257,
+     "target_pct": 35.4,
+     "stop_pct": 57.2,
+     "avg_ret_pct": 0.01,
+     "median_ret_pct": -3.0,
+     "positive_pct": 39.7,
+     "distinct_weeks": 90,
+     "top3_weeks_share_pct": 12.5,
+     "top_weeks": [
+      "2025-33",
+      "2026-10",
+      "2026-02"
+     ]
+    },
+    "stop3_recent": {
+     "n": 90,
+     "target_pct": 41.1,
+     "stop_pct": 56.7,
+     "avg_ret_pct": 0.87,
+     "median_ret_pct": -3.0,
+     "positive_pct": 41.1,
+     "distinct_weeks": 33,
+     "top3_weeks_share_pct": 31.1,
+     "top_weeks": [
+      "2026-10",
+      "2026-02",
+      "2026-03"
+     ]
+    },
+    "rise3": {
+     "n": 257,
+     "up_pct": 44.4,
+     "avg_pct": -0.11
+    },
+    "rise3_recent": {
+     "n": 90,
+     "up_pct": 47.8,
+     "avg_pct": 0.21
     }
    },
    "BASELINE": {
@@ -3620,6 +4184,16 @@
       "2026-40",
       "2026-42"
      ]
+    },
+    "rise3": {
+     "n": 7716,
+     "up_pct": 44.8,
+     "avg_pct": 0.0
+    },
+    "rise3_recent": {
+     "n": 3079,
+     "up_pct": 39.0,
+     "avg_pct": -0.53
     }
    }
   }
@@ -5057,9 +5631,9 @@
  },
  "news": {
   "fetched": 180,
-  "new": 5,
+  "new": 18,
   "errors": {},
-  "items": 367,
+  "items": 385,
   "since": "2026-11-10",
   "days": 16,
   "needed_days": 60,
