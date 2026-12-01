@@ -293,7 +293,8 @@
    },
    "expert_calls": [],
    "news": [],
-   "rank": 1
+   "rank": 1,
+   "statements_checked": false
   },
   {
    "symbol": "MSB",
@@ -578,7 +579,8 @@
    },
    "expert_calls": [],
    "news": [],
-   "rank": 2
+   "rank": 2,
+   "statements_checked": false
   },
   {
    "symbol": "TCH",
@@ -852,7 +854,8 @@
    },
    "expert_calls": [],
    "news": [],
-   "rank": 3
+   "rank": 3,
+   "statements_checked": false
   },
   {
    "symbol": "CTD",
@@ -1115,7 +1118,8 @@
    },
    "expert_calls": [],
    "news": [],
-   "rank": 4
+   "rank": 4,
+   "statements_checked": false
   },
   {
    "symbol": "VPL",
@@ -1368,7 +1372,8 @@
    },
    "expert_calls": [],
    "news": [],
-   "rank": 5
+   "rank": 5,
+   "statements_checked": false
   },
   {
    "symbol": "DBC",
@@ -1628,7 +1633,8 @@
    },
    "expert_calls": [],
    "news": [],
-   "rank": 6
+   "rank": 6,
+   "statements_checked": false
   },
   {
    "symbol": "POW",
@@ -1888,7 +1894,8 @@
    },
    "expert_calls": [],
    "news": [],
-   "rank": 7
+   "rank": 7,
+   "statements_checked": false
   },
   {
    "symbol": "STB",
@@ -2164,7 +2171,8 @@
      "tone": "neutral"
     }
    ],
-   "rank": 8
+   "rank": 8,
+   "statements_checked": false
   },
   {
    "symbol": "FRT",
@@ -2436,7 +2444,8 @@
    },
    "expert_calls": [],
    "news": [],
-   "rank": 9
+   "rank": 9,
+   "statements_checked": false
   },
   {
    "symbol": "VC3",
@@ -2683,7 +2692,8 @@
    },
    "expert_calls": [],
    "news": [],
-   "rank": 10
+   "rank": 10,
+   "statements_checked": false
   }
  ],
  "rebounds": [],
