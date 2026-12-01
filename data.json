@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T15:28",
+ "generated_at": "2026-12-01T15:55",
  "data_as_of": "2026-12-01",
  "vnstock_tier": "free",
  "capital_vnd": 100000000.0,
@@ -87,6 +87,7 @@
    "red_flag": true,
    "red_flag_worst": "UNKNOWN (statements unavailable)",
    "flags": [],
+   "statements_checked": false,
    "fundamentals": {
     "latest_quarter": null,
     "npat_latest_bn": null,
@@ -95,10 +96,13 @@
     "ttm_cfo_to_profit": null
    },
    "sentiment": {
-    "SENTIMENT": "INSUFFICIENT_DATA",
-    "advice": "Too few posts to judge crowd mood.",
-    "posts_scored": 0,
-    "hype_post_share_pct": 0.0
+    "SENTIMENT": "NEUTRAL",
+    "advice": "No crowd extreme detected.",
+    "posts_scored": 14,
+    "hype_post_share_pct": 0.0,
+    "fear_post_share_pct": 0.0,
+    "f319_threads": 1,
+    "fireant_posts": 0
    },
    "plan": {
     "symbol": "NT2",
@@ -108,7 +112,7 @@
     "inputs": {
      "red_flag": true,
      "whale_signal": "BUY_SIGNAL",
-     "sentiment": "INSUFFICIENT_DATA",
+     "sentiment": "NEUTRAL",
      "falling_knife": false
     },
     "last_close_vnd": 23300,
@@ -155,7 +159,8 @@
     ],
     "drivers": [
      "Foreign investors net sold 21,100 shares last session.",
-     "Sector: Utilities."
+     "Sector: Utilities.",
+     "Crowd mood neutral - no retail euphoria yet (room to run)."
     ],
     "catalysts": [
      {
@@ -293,8 +298,7 @@
    },
    "expert_calls": [],
    "news": [],
-   "rank": 1,
-   "statements_checked": false
+   "rank": 1
   },
   {
    "symbol": "MSB",
@@ -380,6 +384,7 @@
      "evidence": "Stock dividends/bonus shares added ~70% to the share count in 3 years. Pro-rata (no ownership dilution), but per-share figures shrink and profit is retained instead of paid in cash."
     }
    ],
+   "statements_checked": false,
    "fundamentals": {
     "latest_quarter": null,
     "npat_latest_bn": null,
@@ -390,8 +395,11 @@
    "sentiment": {
     "SENTIMENT": "INSUFFICIENT_DATA",
     "advice": "Too few posts to judge crowd mood.",
-    "posts_scored": 0,
-    "hype_post_share_pct": 0.0
+    "posts_scored": 3,
+    "hype_post_share_pct": 0.0,
+    "fear_post_share_pct": 0.0,
+    "f319_threads": 0,
+    "fireant_posts": 0
    },
    "plan": {
     "symbol": "MSB",
@@ -579,8 +587,7 @@
    },
    "expert_calls": [],
    "news": [],
-   "rank": 2,
-   "statements_checked": false
+   "rank": 2
   },
   {
    "symbol": "TCH",
@@ -647,6 +654,7 @@
      "evidence": "1 dilutive issuance(s) priced at the 10,000 VND par value - far below market, a transfer of value to subscribers."
     }
    ],
+   "statements_checked": false,
    "fundamentals": {
     "latest_quarter": null,
     "npat_latest_bn": null,
@@ -655,10 +663,13 @@
     "ttm_cfo_to_profit": null
    },
    "sentiment": {
-    "SENTIMENT": "INSUFFICIENT_DATA",
-    "advice": "Too few posts to judge crowd mood.",
-    "posts_scored": 0,
-    "hype_post_share_pct": 0.0
+    "SENTIMENT": "NEUTRAL",
+    "advice": "No crowd extreme detected.",
+    "posts_scored": 16,
+    "hype_post_share_pct": 0.0,
+    "fear_post_share_pct": 0.0,
+    "f319_threads": 3,
+    "fireant_posts": 0
    },
    "plan": {
     "symbol": "TCH",
@@ -668,7 +679,7 @@
     "inputs": {
      "red_flag": true,
      "whale_signal": "BUY_SIGNAL",
-     "sentiment": "INSUFFICIENT_DATA",
+     "sentiment": "NEUTRAL",
      "falling_knife": false
     },
     "last_close_vnd": 12350,
@@ -716,7 +727,8 @@
     ],
     "drivers": [
      "Foreign investors net sold 922,050 shares last session.",
-     "Sector: Real Estate."
+     "Sector: Real Estate.",
+     "Crowd mood neutral - no retail euphoria yet (room to run)."
     ],
     "catalysts": [
      {
@@ -854,8 +866,7 @@
    },
    "expert_calls": [],
    "news": [],
-   "rank": 3,
-   "statements_checked": false
+   "rank": 3
   },
   {
    "symbol": "CTD",
@@ -911,6 +922,7 @@
    "red_flag": true,
    "red_flag_worst": "UNKNOWN (statements unavailable)",
    "flags": [],
+   "statements_checked": false,
    "fundamentals": {
     "latest_quarter": null,
     "npat_latest_bn": null,
@@ -919,10 +931,13 @@
     "ttm_cfo_to_profit": null
    },
    "sentiment": {
-    "SENTIMENT": "INSUFFICIENT_DATA",
-    "advice": "Too few posts to judge crowd mood.",
-    "posts_scored": 0,
-    "hype_post_share_pct": 0.0
+    "SENTIMENT": "NEUTRAL",
+    "advice": "No crowd extreme detected.",
+    "posts_scored": 8,
+    "hype_post_share_pct": 0.0,
+    "fear_post_share_pct": 0.0,
+    "f319_threads": 1,
+    "fireant_posts": 0
    },
    "plan": {
     "symbol": "CTD",
@@ -932,7 +947,7 @@
     "inputs": {
      "red_flag": true,
      "whale_signal": "BUY_SIGNAL",
-     "sentiment": "INSUFFICIENT_DATA",
+     "sentiment": "NEUTRAL",
      "falling_knife": false
     },
     "last_close_vnd": 66400,
@@ -980,7 +995,8 @@
     ],
     "drivers": [
      "Foreign investors net sold 70,348 shares last session.",
-     "Sector: Construction & Materials."
+     "Sector: Construction & Materials.",
+     "Crowd mood neutral - no retail euphoria yet (room to run)."
     ],
     "catalysts": [
      {
@@ -1118,8 +1134,7 @@
    },
    "expert_calls": [],
    "news": [],
-   "rank": 4,
-   "statements_checked": false
+   "rank": 4
   },
   {
    "symbol": "VPL",
@@ -1168,6 +1183,7 @@
    "red_flag": true,
    "red_flag_worst": "UNKNOWN (statements unavailable)",
    "flags": [],
+   "statements_checked": false,
    "fundamentals": {
     "latest_quarter": null,
     "npat_latest_bn": null,
@@ -1179,7 +1195,10 @@
     "SENTIMENT": "INSUFFICIENT_DATA",
     "advice": "Too few posts to judge crowd mood.",
     "posts_scored": 0,
-    "hype_post_share_pct": 0.0
+    "hype_post_share_pct": 0.0,
+    "fear_post_share_pct": 0.0,
+    "f319_threads": 0,
+    "fireant_posts": 0
    },
    "plan": {
     "symbol": "VPL",
@@ -1372,8 +1391,7 @@
    },
    "expert_calls": [],
    "news": [],
-   "rank": 5,
-   "statements_checked": false
+   "rank": 5
   },
   {
    "symbol": "DBC",
@@ -1428,6 +1446,7 @@
      "evidence": "rights_issue of 33% new shares on 2024-07-15 - holders who do not subscribe (or are excluded) are heavily diluted."
     }
    ],
+   "statements_checked": false,
    "fundamentals": {
     "latest_quarter": null,
     "npat_latest_bn": null,
@@ -1439,7 +1458,10 @@
     "SENTIMENT": "INSUFFICIENT_DATA",
     "advice": "Too few posts to judge crowd mood.",
     "posts_scored": 0,
-    "hype_post_share_pct": 0.0
+    "hype_post_share_pct": 0.0,
+    "fear_post_share_pct": 0.0,
+    "f319_threads": 0,
+    "fireant_posts": 0
    },
    "plan": {
     "symbol": "DBC",
@@ -1633,8 +1655,7 @@
    },
    "expert_calls": [],
    "news": [],
-   "rank": 6,
-   "statements_checked": false
+   "rank": 6
   },
   {
    "symbol": "POW",
@@ -1689,6 +1710,7 @@
      "evidence": "1 dilutive issuance(s) priced at the 10,000 VND par value - far below market, a transfer of value to subscribers."
     }
    ],
+   "statements_checked": false,
    "fundamentals": {
     "latest_quarter": null,
     "npat_latest_bn": null,
@@ -1697,10 +1719,13 @@
     "ttm_cfo_to_profit": null
    },
    "sentiment": {
-    "SENTIMENT": "INSUFFICIENT_DATA",
-    "advice": "Too few posts to judge crowd mood.",
-    "posts_scored": 0,
-    "hype_post_share_pct": 0.0
+    "SENTIMENT": "NEUTRAL",
+    "advice": "No crowd extreme detected.",
+    "posts_scored": 16,
+    "hype_post_share_pct": 18.8,
+    "fear_post_share_pct": 6.2,
+    "f319_threads": 3,
+    "fireant_posts": 0
    },
    "plan": {
     "symbol": "POW",
@@ -1710,7 +1735,7 @@
     "inputs": {
      "red_flag": true,
      "whale_signal": "NEUTRAL",
-     "sentiment": "INSUFFICIENT_DATA",
+     "sentiment": "NEUTRAL",
      "falling_knife": false
     },
     "last_close_vnd": 13250,
@@ -1756,7 +1781,8 @@
     ],
     "drivers": [
      "Foreign investors net sold 472,810 shares last session.",
-     "Sector: Utilities."
+     "Sector: Utilities.",
+     "Crowd mood neutral - no retail euphoria yet (room to run)."
     ],
     "catalysts": [
      {
@@ -1894,8 +1920,7 @@
    },
    "expert_calls": [],
    "news": [],
-   "rank": 7,
-   "statements_checked": false
+   "rank": 7
   },
   {
    "symbol": "STB",
@@ -1950,6 +1975,7 @@
    "red_flag": true,
    "red_flag_worst": "UNKNOWN (statements unavailable)",
    "flags": [],
+   "statements_checked": false,
    "fundamentals": {
     "latest_quarter": null,
     "npat_latest_bn": null,
@@ -1960,8 +1986,11 @@
    "sentiment": {
     "SENTIMENT": "INSUFFICIENT_DATA",
     "advice": "Too few posts to judge crowd mood.",
-    "posts_scored": 0,
-    "hype_post_share_pct": 0.0
+    "posts_scored": 4,
+    "hype_post_share_pct": 0.0,
+    "fear_post_share_pct": 0.0,
+    "f319_threads": 0,
+    "fireant_posts": 0
    },
    "plan": {
     "symbol": "STB",
@@ -2171,8 +2200,7 @@
      "tone": "neutral"
     }
    ],
-   "rank": 8,
-   "statements_checked": false
+   "rank": 8
   },
   {
    "symbol": "FRT",
@@ -2239,6 +2267,7 @@
      "evidence": "Stock dividends/bonus shares added ~30% to the share count in 3 years. Pro-rata (no ownership dilution), but per-share figures shrink and profit is retained instead of paid in cash."
     }
    ],
+   "statements_checked": false,
    "fundamentals": {
     "latest_quarter": null,
     "npat_latest_bn": null,
@@ -2250,7 +2279,10 @@
     "SENTIMENT": "INSUFFICIENT_DATA",
     "advice": "Too few posts to judge crowd mood.",
     "posts_scored": 0,
-    "hype_post_share_pct": 0.0
+    "hype_post_share_pct": 0.0,
+    "fear_post_share_pct": 0.0,
+    "f319_threads": 0,
+    "fireant_posts": 0
    },
    "plan": {
     "symbol": "FRT",
@@ -2444,8 +2476,7 @@
    },
    "expert_calls": [],
    "news": [],
-   "rank": 9,
-   "statements_checked": false
+   "rank": 9
   },
   {
    "symbol": "VC3",
@@ -2487,6 +2518,7 @@
    "red_flag": true,
    "red_flag_worst": "UNKNOWN (statements unavailable)",
    "flags": [],
+   "statements_checked": false,
    "fundamentals": {
     "latest_quarter": null,
     "npat_latest_bn": null,
@@ -2498,7 +2530,10 @@
     "SENTIMENT": "INSUFFICIENT_DATA",
     "advice": "Too few posts to judge crowd mood.",
     "posts_scored": 0,
-    "hype_post_share_pct": 0.0
+    "hype_post_share_pct": 0.0,
+    "fear_post_share_pct": 0.0,
+    "f319_threads": 0,
+    "fireant_posts": 0
    },
    "plan": {
     "symbol": "VC3",
@@ -2692,8 +2727,7 @@
    },
    "expert_calls": [],
    "news": [],
-   "rank": 10,
-   "statements_checked": false
+   "rank": 10
   }
  ],
  "rebounds": [],
@@ -3993,7 +4027,7 @@
   ],
   "journal": {
    "graded": 17,
-   "pending": 0,
+   "pending": 10,
    "not_triggered": 3,
    "n": 17,
    "hit_pct": 11.8,
@@ -4501,9 +4535,9 @@
  },
  "news": {
   "fetched": 180,
-  "new": 180,
+  "new": 1,
   "errors": {},
-  "items": 361,
+  "items": 362,
   "since": "2026-11-10",
   "days": 16,
   "needed_days": 60,
