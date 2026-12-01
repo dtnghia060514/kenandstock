@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T15:55",
+ "generated_at": "2026-12-01T16:15",
  "data_as_of": "2026-12-01",
  "vnstock_tier": "free",
  "capital_vnd": 100000000.0,
@@ -298,6 +298,31 @@
    },
    "expert_calls": [],
    "news": [],
+   "foreign": {
+    "label": "STRONG_ACCUMULATION",
+    "score_adj": 0,
+    "net5_bn": 8.4,
+    "net20_bn": 70.8,
+    "net5_pct": 13.7,
+    "net20_pct": 17.4,
+    "participation_pct": 22.5,
+    "streak": -1,
+    "flow_date": "2026-12-01",
+    "last10_net_bn": [
+     16.5,
+     2.4,
+     2.2,
+     11.2,
+     -0.4,
+     8.0,
+     -0.3,
+     0.6,
+     0.7,
+     -0.5
+    ],
+    "reason_en": "Foreigners net bought 70.8 bn VND over the last 20 sessions (+17.4% of trading value); last 5 sessions +8.4 bn (+13.7%). Foreigners make up 22.5% of this stock's trading. Measured on this market's history: after foreign accumulation, stocks reached +5% before -7% in 39% of 3,931 cases vs 36% for all days (+2.6 pp). Not a reliable edge (needs ≥ +3 pp in both the full period and the last 12 months), so it is shown as information only - score unchanged.",
+    "reason_vi": "Khối ngoại mua ròng 70,8 tỷ đồng trong 20 phiên gần nhất (+17,4% giá trị giao dịch); 5 phiên gần nhất +8,4 tỷ (+13,7%). Khối ngoại chiếm 22,5% giao dịch của mã. Đo trên dữ liệu thị trường: sau khi khối ngoại gom, cổ phiếu chạm +5% trước -7% trong 39% của 3.931 trường hợp so với 36% của mọi ngày (+2,6 điểm %). Chưa phải lợi thế đáng tin (cần ≥ +3 điểm % cả toàn giai đoạn và 12 tháng gần nhất) nên chỉ để tham khảo - không cộng/trừ điểm."
+   },
    "rank": 1
   },
   {
@@ -587,6 +612,31 @@
    },
    "expert_calls": [],
    "news": [],
+   "foreign": {
+    "label": "STRONG_DISTRIBUTION",
+    "score_adj": 0,
+    "net5_bn": -18.6,
+    "net20_bn": -266.9,
+    "net5_pct": -2.6,
+    "net20_pct": -10.1,
+    "participation_pct": 12.5,
+    "streak": 1,
+    "flow_date": "2026-12-01",
+    "last10_net_bn": [
+     2.0,
+     2.5,
+     -26.4,
+     -15.9,
+     -18.3,
+     -40.0,
+     28.4,
+     -12.2,
+     -11.7,
+     16.9
+    ],
+    "reason_en": "Foreigners net sold 266.9 bn VND over the last 20 sessions (-10.1% of trading value); last 5 sessions -18.6 bn (-2.6%). Foreigners make up 12.5% of this stock's trading. Measured on this market's history: after foreign distribution, stocks reached +5% before -7% in 34% of 6,539 cases vs 36% for all days (-1.9 pp). Not a reliable edge (needs ≥ +3 pp in both the full period and the last 12 months), so it is shown as information only - score unchanged.",
+    "reason_vi": "Khối ngoại bán ròng 266,9 tỷ đồng trong 20 phiên gần nhất (-10,1% giá trị giao dịch); 5 phiên gần nhất -18,6 tỷ (-2,6%). Khối ngoại chiếm 12,5% giao dịch của mã. Đo trên dữ liệu thị trường: sau khi khối ngoại xả, cổ phiếu chạm +5% trước -7% trong 34% của 6.539 trường hợp so với 36% của mọi ngày (-1,9 điểm %). Chưa phải lợi thế đáng tin (cần ≥ +3 điểm % cả toàn giai đoạn và 12 tháng gần nhất) nên chỉ để tham khảo - không cộng/trừ điểm."
+   },
    "rank": 2
   },
   {
@@ -866,6 +916,31 @@
    },
    "expert_calls": [],
    "news": [],
+   "foreign": {
+    "label": "ACCUMULATION",
+    "score_adj": 0,
+    "net5_bn": 31.9,
+    "net20_bn": 124.9,
+    "net5_pct": 6.6,
+    "net20_pct": 4.7,
+    "participation_pct": 11.3,
+    "streak": -1,
+    "flow_date": "2026-12-01",
+    "last10_net_bn": [
+     9.3,
+     -0.8,
+     -3.4,
+     35.0,
+     -5.6,
+     -2.9,
+     20.8,
+     22.2,
+     3.4,
+     -11.5
+    ],
+    "reason_en": "Foreigners net bought 124.9 bn VND over the last 20 sessions (+4.7% of trading value); last 5 sessions +31.9 bn (+6.6%). Foreigners make up 11.3% of this stock's trading. Measured on this market's history: after foreign accumulation, stocks reached +5% before -7% in 39% of 3,931 cases vs 36% for all days (+2.6 pp). Not a reliable edge (needs ≥ +3 pp in both the full period and the last 12 months), so it is shown as information only - score unchanged.",
+    "reason_vi": "Khối ngoại mua ròng 124,9 tỷ đồng trong 20 phiên gần nhất (+4,7% giá trị giao dịch); 5 phiên gần nhất +31,9 tỷ (+6,6%). Khối ngoại chiếm 11,3% giao dịch của mã. Đo trên dữ liệu thị trường: sau khi khối ngoại gom, cổ phiếu chạm +5% trước -7% trong 39% của 3.931 trường hợp so với 36% của mọi ngày (+2,6 điểm %). Chưa phải lợi thế đáng tin (cần ≥ +3 điểm % cả toàn giai đoạn và 12 tháng gần nhất) nên chỉ để tham khảo - không cộng/trừ điểm."
+   },
    "rank": 3
   },
   {
@@ -1134,6 +1209,31 @@
    },
    "expert_calls": [],
    "news": [],
+   "foreign": {
+    "label": "STRONG_ACCUMULATION",
+    "score_adj": 0,
+    "net5_bn": 61.3,
+    "net20_bn": 256.0,
+    "net5_pct": 23.1,
+    "net20_pct": 21.0,
+    "participation_pct": 22.1,
+    "streak": -2,
+    "flow_date": "2026-12-01",
+    "last10_net_bn": [
+     9.6,
+     14.5,
+     11.3,
+     10.9,
+     7.5,
+     5.6,
+     56.8,
+     4.1,
+     -0.5,
+     -4.7
+    ],
+    "reason_en": "Foreigners net bought 256.0 bn VND over the last 20 sessions (+21.0% of trading value); last 5 sessions +61.3 bn (+23.1%). Net selling 2 sessions in a row. Foreigners make up 22.1% of this stock's trading. Measured on this market's history: after foreign accumulation, stocks reached +5% before -7% in 39% of 3,931 cases vs 36% for all days (+2.6 pp). Not a reliable edge (needs ≥ +3 pp in both the full period and the last 12 months), so it is shown as information only - score unchanged.",
+    "reason_vi": "Khối ngoại mua ròng 256,0 tỷ đồng trong 20 phiên gần nhất (+21,0% giá trị giao dịch); 5 phiên gần nhất +61,3 tỷ (+23,1%). Bán ròng 2 phiên liên tiếp. Khối ngoại chiếm 22,1% giao dịch của mã. Đo trên dữ liệu thị trường: sau khi khối ngoại gom, cổ phiếu chạm +5% trước -7% trong 39% của 3.931 trường hợp so với 36% của mọi ngày (+2,6 điểm %). Chưa phải lợi thế đáng tin (cần ≥ +3 điểm % cả toàn giai đoạn và 12 tháng gần nhất) nên chỉ để tham khảo - không cộng/trừ điểm."
+   },
    "rank": 4
   },
   {
@@ -1391,6 +1491,31 @@
    },
    "expert_calls": [],
    "news": [],
+   "foreign": {
+    "label": "STRONG_DISTRIBUTION",
+    "score_adj": 0,
+    "net5_bn": -124.0,
+    "net20_bn": -393.9,
+    "net5_pct": -42.3,
+    "net20_pct": -36.2,
+    "participation_pct": 30.5,
+    "streak": -28,
+    "flow_date": "2026-12-01",
+    "last10_net_bn": [
+     -9.5,
+     -0.4,
+     -6.8,
+     -7.4,
+     -9.5,
+     -4.1,
+     -77.0,
+     -5.2,
+     -21.1,
+     -16.5
+    ],
+    "reason_en": "Foreigners net sold 393.9 bn VND over the last 20 sessions (-36.2% of trading value); last 5 sessions -124.0 bn (-42.3%). Net selling 28 sessions in a row. Foreigners make up 30.5% of this stock's trading. Measured on this market's history: after foreign distribution, stocks reached +5% before -7% in 34% of 6,539 cases vs 36% for all days (-1.9 pp). Not a reliable edge (needs ≥ +3 pp in both the full period and the last 12 months), so it is shown as information only - score unchanged.",
+    "reason_vi": "Khối ngoại bán ròng 393,9 tỷ đồng trong 20 phiên gần nhất (-36,2% giá trị giao dịch); 5 phiên gần nhất -124,0 tỷ (-42,3%). Bán ròng 28 phiên liên tiếp. Khối ngoại chiếm 30,5% giao dịch của mã. Đo trên dữ liệu thị trường: sau khi khối ngoại xả, cổ phiếu chạm +5% trước -7% trong 34% của 6.539 trường hợp so với 36% của mọi ngày (-1,9 điểm %). Chưa phải lợi thế đáng tin (cần ≥ +3 điểm % cả toàn giai đoạn và 12 tháng gần nhất) nên chỉ để tham khảo - không cộng/trừ điểm."
+   },
    "rank": 5
   },
   {
@@ -1655,6 +1780,31 @@
    },
    "expert_calls": [],
    "news": [],
+   "foreign": {
+    "label": "NEUTRAL",
+    "score_adj": 0,
+    "net5_bn": -2.8,
+    "net20_bn": 5.7,
+    "net5_pct": -1.7,
+    "net20_pct": 0.8,
+    "participation_pct": 7.8,
+    "streak": -1,
+    "flow_date": "2026-12-01",
+    "last10_net_bn": [
+     9.1,
+     -0.5,
+     -0.2,
+     -4.5,
+     2.3,
+     5.0,
+     -5.2,
+     -0.1,
+     1.0,
+     -3.4
+    ],
+    "reason_en": "Foreigners net bought 5.7 bn VND over the last 20 sessions (+0.8% of trading value); last 5 sessions -2.8 bn (-1.7%). Foreigners make up 7.8% of this stock's trading. No clear foreign footprint - neither a reason to buy nor to avoid.",
+    "reason_vi": "Khối ngoại mua ròng 5,7 tỷ đồng trong 20 phiên gần nhất (+0,8% giá trị giao dịch); 5 phiên gần nhất -2,8 tỷ (-1,7%). Khối ngoại chiếm 7,8% giao dịch của mã. Không có dấu chân khối ngoại rõ ràng - không phải lý do để mua hay tránh."
+   },
    "rank": 6
   },
   {
@@ -1920,6 +2070,31 @@
    },
    "expert_calls": [],
    "news": [],
+   "foreign": {
+    "label": "ACCUMULATION",
+    "score_adj": 0,
+    "net5_bn": -6.4,
+    "net20_bn": 642.8,
+    "net5_pct": -1.3,
+    "net20_pct": 27.4,
+    "participation_pct": 22.8,
+    "streak": -1,
+    "flow_date": "2026-12-01",
+    "last10_net_bn": [
+     53.9,
+     -4.0,
+     5.5,
+     152.1,
+     176.5,
+     -26.3,
+     23.3,
+     -1.4,
+     4.1,
+     -6.1
+    ],
+    "reason_en": "Foreigners net bought 642.8 bn VND over the last 20 sessions (+27.4% of trading value); last 5 sessions -6.4 bn (-1.3%). Foreigners make up 22.8% of this stock's trading. Measured on this market's history: after foreign accumulation, stocks reached +5% before -7% in 39% of 3,931 cases vs 36% for all days (+2.6 pp). Not a reliable edge (needs ≥ +3 pp in both the full period and the last 12 months), so it is shown as information only - score unchanged.",
+    "reason_vi": "Khối ngoại mua ròng 642,8 tỷ đồng trong 20 phiên gần nhất (+27,4% giá trị giao dịch); 5 phiên gần nhất -6,4 tỷ (-1,3%). Khối ngoại chiếm 22,8% giao dịch của mã. Đo trên dữ liệu thị trường: sau khi khối ngoại gom, cổ phiếu chạm +5% trước -7% trong 39% của 3.931 trường hợp so với 36% của mọi ngày (+2,6 điểm %). Chưa phải lợi thế đáng tin (cần ≥ +3 điểm % cả toàn giai đoạn và 12 tháng gần nhất) nên chỉ để tham khảo - không cộng/trừ điểm."
+   },
    "rank": 7
   },
   {
@@ -2200,6 +2375,31 @@
      "tone": "neutral"
     }
    ],
+   "foreign": {
+    "label": "STRONG_DISTRIBUTION",
+    "score_adj": 0,
+    "net5_bn": -30.3,
+    "net20_bn": -404.3,
+    "net5_pct": -4.6,
+    "net20_pct": -11.2,
+    "participation_pct": 18.8,
+    "streak": -3,
+    "flow_date": "2026-12-01",
+    "last10_net_bn": [
+     -38.1,
+     -21.5,
+     -17.7,
+     -46.6,
+     -15.5,
+     -17.8,
+     8.6,
+     -7.4,
+     -9.3,
+     -4.5
+    ],
+    "reason_en": "Foreigners net sold 404.3 bn VND over the last 20 sessions (-11.2% of trading value); last 5 sessions -30.3 bn (-4.6%). Net selling 3 sessions in a row. Foreigners make up 18.8% of this stock's trading. Measured on this market's history: after foreign distribution, stocks reached +5% before -7% in 34% of 6,539 cases vs 36% for all days (-1.9 pp). Not a reliable edge (needs ≥ +3 pp in both the full period and the last 12 months), so it is shown as information only - score unchanged.",
+    "reason_vi": "Khối ngoại bán ròng 404,3 tỷ đồng trong 20 phiên gần nhất (-11,2% giá trị giao dịch); 5 phiên gần nhất -30,3 tỷ (-4,6%). Bán ròng 3 phiên liên tiếp. Khối ngoại chiếm 18,8% giao dịch của mã. Đo trên dữ liệu thị trường: sau khi khối ngoại xả, cổ phiếu chạm +5% trước -7% trong 34% của 6.539 trường hợp so với 36% của mọi ngày (-1,9 điểm %). Chưa phải lợi thế đáng tin (cần ≥ +3 điểm % cả toàn giai đoạn và 12 tháng gần nhất) nên chỉ để tham khảo - không cộng/trừ điểm."
+   },
    "rank": 8
   },
   {
@@ -2476,6 +2676,31 @@
    },
    "expert_calls": [],
    "news": [],
+   "foreign": {
+    "label": "STRONG_ACCUMULATION",
+    "score_adj": 0,
+    "net5_bn": 70.8,
+    "net20_bn": 113.3,
+    "net5_pct": 28.4,
+    "net20_pct": 12.7,
+    "participation_pct": 37.5,
+    "streak": 3,
+    "flow_date": "2026-12-01",
+    "last10_net_bn": [
+     -1.0,
+     21.9,
+     8.3,
+     -20.5,
+     -16.8,
+     9.6,
+     -3.0,
+     23.8,
+     10.2,
+     30.2
+    ],
+    "reason_en": "Foreigners net bought 113.3 bn VND over the last 20 sessions (+12.7% of trading value); last 5 sessions +70.8 bn (+28.4%). Net buying 3 sessions in a row. Foreigners make up 37.5% of this stock's trading. Measured on this market's history: after foreign accumulation, stocks reached +5% before -7% in 39% of 3,931 cases vs 36% for all days (+2.6 pp). Not a reliable edge (needs ≥ +3 pp in both the full period and the last 12 months), so it is shown as information only - score unchanged.",
+    "reason_vi": "Khối ngoại mua ròng 113,3 tỷ đồng trong 20 phiên gần nhất (+12,7% giá trị giao dịch); 5 phiên gần nhất +70,8 tỷ (+28,4%). Mua ròng 3 phiên liên tiếp. Khối ngoại chiếm 37,5% giao dịch của mã. Đo trên dữ liệu thị trường: sau khi khối ngoại gom, cổ phiếu chạm +5% trước -7% trong 39% của 3.931 trường hợp so với 36% của mọi ngày (+2,6 điểm %). Chưa phải lợi thế đáng tin (cần ≥ +3 điểm % cả toàn giai đoạn và 12 tháng gần nhất) nên chỉ để tham khảo - không cộng/trừ điểm."
+   },
    "rank": 9
   },
   {
@@ -2727,6 +2952,31 @@
    },
    "expert_calls": [],
    "news": [],
+   "foreign": {
+    "label": "LOW_PARTICIPATION",
+    "score_adj": 0,
+    "net5_bn": 0.0,
+    "net20_bn": 0.0,
+    "net5_pct": 0.0,
+    "net20_pct": 0.0,
+    "participation_pct": 0.0,
+    "streak": 1,
+    "flow_date": "2026-12-01",
+    "last10_net_bn": [
+     0.0,
+     -0.0,
+     0.0,
+     -0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "reason_en": "Foreigners net bought 0.0 bn VND over the last 20 sessions (+0.0% of trading value); last 5 sessions +0.0 bn (+0.0%). Foreigners make up 0.0% of this stock's trading - too little for their flow to mean much. No clear foreign footprint - neither a reason to buy nor to avoid.",
+    "reason_vi": "Khối ngoại mua ròng 0,0 tỷ đồng trong 20 phiên gần nhất (+0,0% giá trị giao dịch); 5 phiên gần nhất +0,0 tỷ (+0,0%). Khối ngoại chiếm 0,0% giao dịch của mã - quá ít để dòng tiền của họ có ý nghĩa. Không có dấu chân khối ngoại rõ ràng - không phải lý do để mua hay tránh."
+   },
    "rank": 10
   }
  ],
@@ -3372,6 +3622,278 @@
      ]
     }
    }
+  }
+ },
+ "foreign_evidence": {
+  "full": {
+   "STRONG_ACCUMULATION": {
+    "n": 1599,
+    "target_pct": 40.3,
+    "stop_pct": 23.3,
+    "avg_ret_pct": 0.21,
+    "median_ret_pct": 0.71,
+    "positive_pct": 52.8,
+    "distinct_weeks": 140,
+    "top3_weeks_share_pct": 4.0,
+    "top_weeks": [
+     "2025-28",
+     "2024-06",
+     "2025-21"
+    ]
+   },
+   "ACCUMULATION": {
+    "n": 2332,
+    "target_pct": 37.8,
+    "stop_pct": 24.8,
+    "avg_ret_pct": -0.18,
+    "median_ret_pct": 0.27,
+    "positive_pct": 50.6,
+    "distinct_weeks": 139,
+    "top3_weeks_share_pct": 3.9,
+    "top_weeks": [
+     "2025-31",
+     "2026-03",
+     "2024-42"
+    ]
+   },
+   "NEUTRAL": {
+    "n": 3680,
+    "target_pct": 37.7,
+    "stop_pct": 26.9,
+    "avg_ret_pct": -0.33,
+    "median_ret_pct": 0.0,
+    "positive_pct": 49.7,
+    "distinct_weeks": 139,
+    "top3_weeks_share_pct": 3.4,
+    "top_weeks": [
+     "2025-11",
+     "2025-32",
+     "2024-14"
+    ]
+   },
+   "DISTRIBUTION": {
+    "n": 3125,
+    "target_pct": 35.3,
+    "stop_pct": 25.5,
+    "avg_ret_pct": -0.36,
+    "median_ret_pct": 0.0,
+    "positive_pct": 49.0,
+    "distinct_weeks": 140,
+    "top3_weeks_share_pct": 3.2,
+    "top_weeks": [
+     "2025-04",
+     "2025-37",
+     "2026-07"
+    ]
+   },
+   "STRONG_DISTRIBUTION": {
+    "n": 3414,
+    "target_pct": 33.4,
+    "stop_pct": 22.4,
+    "avg_ret_pct": -0.29,
+    "median_ret_pct": 0.0,
+    "positive_pct": 49.2,
+    "distinct_weeks": 141,
+    "top3_weeks_share_pct": 3.6,
+    "top_weeks": [
+     "2025-39",
+     "2025-42",
+     "2024-47"
+    ]
+   },
+   "LOW_PARTICIPATION": {
+    "n": 1194,
+    "target_pct": 33.8,
+    "stop_pct": 26.3,
+    "avg_ret_pct": -0.45,
+    "median_ret_pct": 0.0,
+    "positive_pct": 48.4,
+    "distinct_weeks": 132,
+    "top3_weeks_share_pct": 7.0,
+    "top_weeks": [
+     "2024-04",
+     "2024-03",
+     "2024-05"
+    ]
+   },
+   "ALL": {
+    "n": 15344,
+    "target_pct": 36.2,
+    "stop_pct": 24.9,
+    "avg_ret_pct": -0.26,
+    "median_ret_pct": 0.0,
+    "positive_pct": 49.8,
+    "distinct_weeks": 143,
+    "top3_weeks_share_pct": 2.3,
+    "top_weeks": [
+     "2024-33",
+     "2024-34",
+     "2024-35"
+    ]
+   }
+  },
+  "recent": {
+   "STRONG_ACCUMULATION": {
+    "n": 519,
+    "target_pct": 34.9,
+    "stop_pct": 31.0,
+    "avg_ret_pct": -0.71,
+    "median_ret_pct": -0.76,
+    "positive_pct": 44.3,
+    "distinct_weeks": 49,
+    "top3_weeks_share_pct": 11.4,
+    "top_weeks": [
+     "2026-03",
+     "2025-52",
+     "2026-09"
+    ]
+   },
+   "ACCUMULATION": {
+    "n": 719,
+    "target_pct": 35.9,
+    "stop_pct": 31.0,
+    "avg_ret_pct": -0.74,
+    "median_ret_pct": -0.89,
+    "positive_pct": 45.2,
+    "distinct_weeks": 48,
+    "top3_weeks_share_pct": 11.0,
+    "top_weeks": [
+     "2026-03",
+     "2026-05",
+     "2026-04"
+    ]
+   },
+   "NEUTRAL": {
+    "n": 1004,
+    "target_pct": 34.9,
+    "stop_pct": 31.7,
+    "avg_ret_pct": -0.85,
+    "median_ret_pct": -0.97,
+    "positive_pct": 46.3,
+    "distinct_weeks": 48,
+    "top3_weeks_share_pct": 8.4,
+    "top_weeks": [
+     "2026-05",
+     "2026-10",
+     "2026-46"
+    ]
+   },
+   "DISTRIBUTION": {
+    "n": 1058,
+    "target_pct": 35.6,
+    "stop_pct": 29.9,
+    "avg_ret_pct": -0.63,
+    "median_ret_pct": -0.59,
+    "positive_pct": 46.1,
+    "distinct_weeks": 48,
+    "top3_weeks_share_pct": 9.2,
+    "top_weeks": [
+     "2026-07",
+     "2026-24",
+     "2026-30"
+    ]
+   },
+   "STRONG_DISTRIBUTION": {
+    "n": 1194,
+    "target_pct": 34.0,
+    "stop_pct": 28.4,
+    "avg_ret_pct": -0.55,
+    "median_ret_pct": -0.19,
+    "positive_pct": 48.0,
+    "distinct_weeks": 48,
+    "top3_weeks_share_pct": 9.5,
+    "top_weeks": [
+     "2026-20",
+     "2026-23",
+     "2026-21"
+    ]
+   },
+   "LOW_PARTICIPATION": {
+    "n": 460,
+    "target_pct": 33.9,
+    "stop_pct": 32.8,
+    "avg_ret_pct": -0.96,
+    "median_ret_pct": -0.85,
+    "positive_pct": 44.6,
+    "distinct_weeks": 47,
+    "top3_weeks_share_pct": 10.4,
+    "top_weeks": [
+     "2025-49",
+     "2026-13",
+     "2026-14"
+    ]
+   },
+   "ALL": {
+    "n": 4954,
+    "target_pct": 34.9,
+    "stop_pct": 30.4,
+    "avg_ret_pct": -0.71,
+    "median_ret_pct": -0.62,
+    "positive_pct": 46.1,
+    "distinct_weeks": 49,
+    "top3_weeks_share_pct": 6.8,
+    "top_weeks": [
+     "2026-13",
+     "2026-14",
+     "2026-07"
+    ]
+   }
+  },
+  "accumulation": {
+   "full": {
+    "n": 3931,
+    "target_pct": 38.8,
+    "base_target_pct": 36.2,
+    "edge_pp": 2.6,
+    "avg_ret_pct": -0.02,
+    "base_avg_ret_pct": -0.26,
+    "stop_pct": 24.2,
+    "base_stop_pct": 24.9
+   },
+   "recent": {
+    "n": 1238,
+    "target_pct": 35.5,
+    "base_target_pct": 34.9,
+    "edge_pp": 0.6,
+    "avg_ret_pct": -0.73,
+    "base_avg_ret_pct": -0.71,
+    "stop_pct": 31.0,
+    "base_stop_pct": 30.4
+   }
+  },
+  "distribution": {
+   "full": {
+    "n": 6539,
+    "target_pct": 34.3,
+    "base_target_pct": 36.2,
+    "edge_pp": -1.9,
+    "avg_ret_pct": -0.33,
+    "base_avg_ret_pct": -0.26,
+    "stop_pct": 23.9,
+    "base_stop_pct": 24.9
+   },
+   "recent": {
+    "n": 2252,
+    "target_pct": 34.8,
+    "base_target_pct": 34.9,
+    "edge_pp": -0.1,
+    "avg_ret_pct": -0.59,
+    "base_avg_ret_pct": -0.71,
+    "stop_pct": 29.1,
+    "base_stop_pct": 30.4
+   }
+  },
+  "accumulation_supported": false,
+  "distribution_supported": false,
+  "rules": {
+   "target_pct": 5.0,
+   "stop_pct": 7.000000000000001,
+   "horizon": 10,
+   "strong_pct": 5.0,
+   "mild_pct": 1.5,
+   "min_participation_pct": 2.0,
+   "min_edge_pp": 3.0,
+   "min_n": 100
   }
  },
  "self_review": {
@@ -4535,9 +5057,9 @@
  },
  "news": {
   "fetched": 180,
-  "new": 1,
+  "new": 5,
   "errors": {},
-  "items": 362,
+  "items": 367,
   "since": "2026-11-10",
   "days": 16,
   "needed_days": 60,
