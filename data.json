@@ -370,7 +370,71 @@
     "reason_en": "Foreigners net bought 70.8 bn VND over the last 20 sessions (+17.4% of trading value); last 5 sessions +8.4 bn (+13.7%). Foreigners make up 22.5% of this stock's trading. Measured on this market's history: after foreign accumulation, stocks reached +5% before -7% in 39% of 3,931 cases vs 36% for all days (+2.6 pp). Not a reliable edge (needs ≥ +3 pp in both the full period and the last 12 months), so it is shown as information only - score unchanged.",
     "reason_vi": "Khối ngoại mua ròng 70,8 tỷ đồng trong 20 phiên gần nhất (+17,4% giá trị giao dịch); 5 phiên gần nhất +8,4 tỷ (+13,7%). Khối ngoại chiếm 22,5% giao dịch của mã. Đo trên dữ liệu thị trường: sau khi khối ngoại gom, cổ phiếu chạm +5% trước -7% trong 39% của 3.931 trường hợp so với 36% của mọi ngày (+2,6 điểm %). Chưa phải lợi thế đáng tin (cần ≥ +3 điểm % cả toàn giai đoạn và 12 tháng gần nhất) nên chỉ để tham khảo - không cộng/trừ điểm."
    },
-   "rank": 1
+   "rank": 1,
+   "progress": {
+    "pct": 16,
+    "best": {
+     "key": "OVERSOLD_CONFIRMED",
+     "en": "Oversold + Agent 2 bottom signal",
+     "vi": "Quá bán + tín hiệu đáy Agent 2",
+     "pct": 16,
+     "criteria": [
+      {
+       "key": "oversold",
+       "en": "Oversold (4+ down sessions totalling ≤ −10%, or −12% in 5 sessions)",
+       "vi": "Quá bán (≥ 4 phiên giảm tổng ≤ −10%, hoặc −12% trong 5 phiên)",
+       "pct": 32,
+       "met": false,
+       "value_en": "closest in the last 10 sessions (2026-11-19): 2 down session(s) -1.4%, +1.5% in 5 sessions · a close ≤ 20,592 VND next session would qualify",
+       "value_vi": "gần nhất trong 10 phiên (2026-11-19): 2 phiên giảm -1.4%, +1.5% trong 5 phiên · đóng cửa ≤ 20,592 VND phiên tới sẽ đạt"
+      },
+      {
+       "key": "bottom_signal",
+       "en": "Agent 2 bottom signal after the slide (climax / no-supply / demand day)",
+       "vi": "Tín hiệu đáy Agent 2 sau nhịp giảm (cao trào bán / cạn cung / phiên cầu vào)",
+       "pct": 8,
+       "met": false,
+       "value_en": "demand day today: -0.9%, close at 0% of range, volume 0.3x (need ≥ +2%, ≥ 60%, ≥ 1.2x) - counts only once the stock is oversold",
+       "value_vi": "phiên cầu vào hôm nay: -0.9%, đóng cửa ở 0% biên độ, khối lượng 0.3 lần (cần ≥ +2%, ≥ 60%, ≥ 1,2 lần) - chỉ tính khi cổ phiếu đã quá bán",
+       "counts": false
+      }
+     ]
+    },
+    "paths": [
+     {
+      "key": "OVERSOLD_CONFIRMED",
+      "en": "Oversold + Agent 2 bottom signal",
+      "vi": "Quá bán + tín hiệu đáy Agent 2",
+      "pct": 16,
+      "criteria": [
+       {
+        "key": "oversold",
+        "en": "Oversold (4+ down sessions totalling ≤ −10%, or −12% in 5 sessions)",
+        "vi": "Quá bán (≥ 4 phiên giảm tổng ≤ −10%, hoặc −12% trong 5 phiên)",
+        "pct": 32,
+        "met": false,
+        "value_en": "closest in the last 10 sessions (2026-11-19): 2 down session(s) -1.4%, +1.5% in 5 sessions · a close ≤ 20,592 VND next session would qualify",
+        "value_vi": "gần nhất trong 10 phiên (2026-11-19): 2 phiên giảm -1.4%, +1.5% trong 5 phiên · đóng cửa ≤ 20,592 VND phiên tới sẽ đạt"
+       },
+       {
+        "key": "bottom_signal",
+        "en": "Agent 2 bottom signal after the slide (climax / no-supply / demand day)",
+        "vi": "Tín hiệu đáy Agent 2 sau nhịp giảm (cao trào bán / cạn cung / phiên cầu vào)",
+        "pct": 8,
+        "met": false,
+        "value_en": "demand day today: -0.9%, close at 0% of range, volume 0.3x (need ≥ +2%, ≥ 60%, ≥ 1.2x) - counts only once the stock is oversold",
+        "value_vi": "phiên cầu vào hôm nay: -0.9%, đóng cửa ở 0% biên độ, khối lượng 0.3 lần (cần ≥ +2%, ≥ 60%, ≥ 1,2 lần) - chỉ tính khi cổ phiếu đã quá bán",
+        "counts": false
+       }
+      ]
+     }
+    ],
+    "blockers": [],
+    "allowed": [
+     "OVERSOLD_CONFIRMED"
+    ],
+    "date": "2026-12-01"
+   }
   },
   {
    "symbol": "VPL",
@@ -699,7 +763,71 @@
     "reason_en": "Foreigners net sold 393.9 bn VND over the last 20 sessions (-36.2% of trading value); last 5 sessions -124.0 bn (-42.3%). Net selling 28 sessions in a row. Foreigners make up 30.5% of this stock's trading. Measured on this market's history: after foreign distribution, stocks reached +5% before -7% in 34% of 6,539 cases vs 36% for all days (-1.9 pp). Not a reliable edge (needs ≥ +3 pp in both the full period and the last 12 months), so it is shown as information only - score unchanged.",
     "reason_vi": "Khối ngoại bán ròng 393,9 tỷ đồng trong 20 phiên gần nhất (-36,2% giá trị giao dịch); 5 phiên gần nhất -124,0 tỷ (-42,3%). Bán ròng 28 phiên liên tiếp. Khối ngoại chiếm 30,5% giao dịch của mã. Đo trên dữ liệu thị trường: sau khi khối ngoại xả, cổ phiếu chạm +5% trước -7% trong 34% của 6.539 trường hợp so với 36% của mọi ngày (-1,9 điểm %). Chưa phải lợi thế đáng tin (cần ≥ +3 điểm % cả toàn giai đoạn và 12 tháng gần nhất) nên chỉ để tham khảo - không cộng/trừ điểm."
    },
-   "rank": 2
+   "rank": 2,
+   "progress": {
+    "pct": 15,
+    "best": {
+     "key": "OVERSOLD_CONFIRMED",
+     "en": "Oversold + Agent 2 bottom signal",
+     "vi": "Quá bán + tín hiệu đáy Agent 2",
+     "pct": 15,
+     "criteria": [
+      {
+       "key": "oversold",
+       "en": "Oversold (4+ down sessions totalling ≤ −10%, or −12% in 5 sessions)",
+       "vi": "Quá bán (≥ 4 phiên giảm tổng ≤ −10%, hoặc −12% trong 5 phiên)",
+       "pct": 30,
+       "met": false,
+       "value_en": "closest in the last 10 sessions (2026-11-26): 1 down session(s) -3.5%, -1.0% in 5 sessions · a close ≤ 82,368 VND next session would qualify",
+       "value_vi": "gần nhất trong 10 phiên (2026-11-26): 1 phiên giảm -3.5%, -1.0% trong 5 phiên · đóng cửa ≤ 82,368 VND phiên tới sẽ đạt"
+      },
+      {
+       "key": "bottom_signal",
+       "en": "Agent 2 bottom signal after the slide (climax / no-supply / demand day)",
+       "vi": "Tín hiệu đáy Agent 2 sau nhịp giảm (cao trào bán / cạn cung / phiên cầu vào)",
+       "pct": 51,
+       "met": false,
+       "value_en": "demand day today: +0.0%, close at 92% of range, volume 0.6x (need ≥ +2%, ≥ 60%, ≥ 1.2x) - counts only once the stock is oversold",
+       "value_vi": "phiên cầu vào hôm nay: +0.0%, đóng cửa ở 92% biên độ, khối lượng 0.6 lần (cần ≥ +2%, ≥ 60%, ≥ 1,2 lần) - chỉ tính khi cổ phiếu đã quá bán",
+       "counts": false
+      }
+     ]
+    },
+    "paths": [
+     {
+      "key": "OVERSOLD_CONFIRMED",
+      "en": "Oversold + Agent 2 bottom signal",
+      "vi": "Quá bán + tín hiệu đáy Agent 2",
+      "pct": 15,
+      "criteria": [
+       {
+        "key": "oversold",
+        "en": "Oversold (4+ down sessions totalling ≤ −10%, or −12% in 5 sessions)",
+        "vi": "Quá bán (≥ 4 phiên giảm tổng ≤ −10%, hoặc −12% trong 5 phiên)",
+        "pct": 30,
+        "met": false,
+        "value_en": "closest in the last 10 sessions (2026-11-26): 1 down session(s) -3.5%, -1.0% in 5 sessions · a close ≤ 82,368 VND next session would qualify",
+        "value_vi": "gần nhất trong 10 phiên (2026-11-26): 1 phiên giảm -3.5%, -1.0% trong 5 phiên · đóng cửa ≤ 82,368 VND phiên tới sẽ đạt"
+       },
+       {
+        "key": "bottom_signal",
+        "en": "Agent 2 bottom signal after the slide (climax / no-supply / demand day)",
+        "vi": "Tín hiệu đáy Agent 2 sau nhịp giảm (cao trào bán / cạn cung / phiên cầu vào)",
+        "pct": 51,
+        "met": false,
+        "value_en": "demand day today: +0.0%, close at 92% of range, volume 0.6x (need ≥ +2%, ≥ 60%, ≥ 1.2x) - counts only once the stock is oversold",
+        "value_vi": "phiên cầu vào hôm nay: +0.0%, đóng cửa ở 92% biên độ, khối lượng 0.6 lần (cần ≥ +2%, ≥ 60%, ≥ 1,2 lần) - chỉ tính khi cổ phiếu đã quá bán",
+        "counts": false
+       }
+      ]
+     }
+    ],
+    "blockers": [],
+    "allowed": [
+     "OVERSOLD_CONFIRMED"
+    ],
+    "date": "2026-12-01"
+   }
   },
   {
    "symbol": "DBC",
@@ -1035,7 +1163,71 @@
     "reason_en": "Foreigners net bought 5.7 bn VND over the last 20 sessions (+0.8% of trading value); last 5 sessions -2.8 bn (-1.7%). Foreigners make up 7.8% of this stock's trading. No clear foreign footprint - neither a reason to buy nor to avoid.",
     "reason_vi": "Khối ngoại mua ròng 5,7 tỷ đồng trong 20 phiên gần nhất (+0,8% giá trị giao dịch); 5 phiên gần nhất -2,8 tỷ (-1,7%). Khối ngoại chiếm 7,8% giao dịch của mã. Không có dấu chân khối ngoại rõ ràng - không phải lý do để mua hay tránh."
    },
-   "rank": 3
+   "rank": 3,
+   "progress": {
+    "pct": 28,
+    "best": {
+     "key": "OVERSOLD_CONFIRMED",
+     "en": "Oversold + Agent 2 bottom signal",
+     "vi": "Quá bán + tín hiệu đáy Agent 2",
+     "pct": 28,
+     "criteria": [
+      {
+       "key": "oversold",
+       "en": "Oversold (4+ down sessions totalling ≤ −10%, or −12% in 5 sessions)",
+       "vi": "Quá bán (≥ 4 phiên giảm tổng ≤ −10%, hoặc −12% trong 5 phiên)",
+       "pct": 55,
+       "met": false,
+       "value_en": "closest in the last 10 sessions (2026-11-26): 2 down session(s) -5.5%, -6.6% in 5 sessions · a close ≤ 13,640 VND next session would qualify",
+       "value_vi": "gần nhất trong 10 phiên (2026-11-26): 2 phiên giảm -5.5%, -6.6% trong 5 phiên · đóng cửa ≤ 13,640 VND phiên tới sẽ đạt"
+      },
+      {
+       "key": "bottom_signal",
+       "en": "Agent 2 bottom signal after the slide (climax / no-supply / demand day)",
+       "vi": "Tín hiệu đáy Agent 2 sau nhịp giảm (cao trào bán / cạn cung / phiên cầu vào)",
+       "pct": 58,
+       "met": false,
+       "value_en": "demand day today: +0.6%, close at 100% of range, volume 0.5x (need ≥ +2%, ≥ 60%, ≥ 1.2x) - counts only once the stock is oversold",
+       "value_vi": "phiên cầu vào hôm nay: +0.6%, đóng cửa ở 100% biên độ, khối lượng 0.5 lần (cần ≥ +2%, ≥ 60%, ≥ 1,2 lần) - chỉ tính khi cổ phiếu đã quá bán",
+       "counts": false
+      }
+     ]
+    },
+    "paths": [
+     {
+      "key": "OVERSOLD_CONFIRMED",
+      "en": "Oversold + Agent 2 bottom signal",
+      "vi": "Quá bán + tín hiệu đáy Agent 2",
+      "pct": 28,
+      "criteria": [
+       {
+        "key": "oversold",
+        "en": "Oversold (4+ down sessions totalling ≤ −10%, or −12% in 5 sessions)",
+        "vi": "Quá bán (≥ 4 phiên giảm tổng ≤ −10%, hoặc −12% trong 5 phiên)",
+        "pct": 55,
+        "met": false,
+        "value_en": "closest in the last 10 sessions (2026-11-26): 2 down session(s) -5.5%, -6.6% in 5 sessions · a close ≤ 13,640 VND next session would qualify",
+        "value_vi": "gần nhất trong 10 phiên (2026-11-26): 2 phiên giảm -5.5%, -6.6% trong 5 phiên · đóng cửa ≤ 13,640 VND phiên tới sẽ đạt"
+       },
+       {
+        "key": "bottom_signal",
+        "en": "Agent 2 bottom signal after the slide (climax / no-supply / demand day)",
+        "vi": "Tín hiệu đáy Agent 2 sau nhịp giảm (cao trào bán / cạn cung / phiên cầu vào)",
+        "pct": 58,
+        "met": false,
+        "value_en": "demand day today: +0.6%, close at 100% of range, volume 0.5x (need ≥ +2%, ≥ 60%, ≥ 1.2x) - counts only once the stock is oversold",
+        "value_vi": "phiên cầu vào hôm nay: +0.6%, đóng cửa ở 100% biên độ, khối lượng 0.5 lần (cần ≥ +2%, ≥ 60%, ≥ 1,2 lần) - chỉ tính khi cổ phiếu đã quá bán",
+        "counts": false
+       }
+      ]
+     }
+    ],
+    "blockers": [],
+    "allowed": [
+     "OVERSOLD_CONFIRMED"
+    ],
+    "date": "2026-12-01"
+   }
   },
   {
    "symbol": "POW",
@@ -1372,7 +1564,71 @@
     "reason_en": "Foreigners net bought 642.8 bn VND over the last 20 sessions (+27.4% of trading value); last 5 sessions -6.4 bn (-1.3%). Foreigners make up 22.8% of this stock's trading. Measured on this market's history: after foreign accumulation, stocks reached +5% before -7% in 39% of 3,931 cases vs 36% for all days (+2.6 pp). Not a reliable edge (needs ≥ +3 pp in both the full period and the last 12 months), so it is shown as information only - score unchanged.",
     "reason_vi": "Khối ngoại mua ròng 642,8 tỷ đồng trong 20 phiên gần nhất (+27,4% giá trị giao dịch); 5 phiên gần nhất -6,4 tỷ (-1,3%). Khối ngoại chiếm 22,8% giao dịch của mã. Đo trên dữ liệu thị trường: sau khi khối ngoại gom, cổ phiếu chạm +5% trước -7% trong 39% của 3.931 trường hợp so với 36% của mọi ngày (+2,6 điểm %). Chưa phải lợi thế đáng tin (cần ≥ +3 điểm % cả toàn giai đoạn và 12 tháng gần nhất) nên chỉ để tham khảo - không cộng/trừ điểm."
    },
-   "rank": 4
+   "rank": 4,
+   "progress": {
+    "pct": 22,
+    "best": {
+     "key": "OVERSOLD_CONFIRMED",
+     "en": "Oversold + Agent 2 bottom signal",
+     "vi": "Quá bán + tín hiệu đáy Agent 2",
+     "pct": 22,
+     "criteria": [
+      {
+       "key": "oversold",
+       "en": "Oversold (4+ down sessions totalling ≤ −10%, or −12% in 5 sessions)",
+       "vi": "Quá bán (≥ 4 phiên giảm tổng ≤ −10%, hoặc −12% trong 5 phiên)",
+       "pct": 43,
+       "met": false,
+       "value_en": "closest in the last 10 sessions (2026-11-26): 2 down session(s) -3.6%, -1.5% in 5 sessions · a close ≤ 11,616 VND next session would qualify",
+       "value_vi": "gần nhất trong 10 phiên (2026-11-26): 2 phiên giảm -3.6%, -1.5% trong 5 phiên · đóng cửa ≤ 11,616 VND phiên tới sẽ đạt"
+      },
+      {
+       "key": "bottom_signal",
+       "en": "Agent 2 bottom signal after the slide (climax / no-supply / demand day)",
+       "vi": "Tín hiệu đáy Agent 2 sau nhịp giảm (cao trào bán / cạn cung / phiên cầu vào)",
+       "pct": 53,
+       "met": false,
+       "value_en": "demand day today: -0.4%, close at 71% of range, volume 0.7x (need ≥ +2%, ≥ 60%, ≥ 1.2x) - counts only once the stock is oversold",
+       "value_vi": "phiên cầu vào hôm nay: -0.4%, đóng cửa ở 71% biên độ, khối lượng 0.7 lần (cần ≥ +2%, ≥ 60%, ≥ 1,2 lần) - chỉ tính khi cổ phiếu đã quá bán",
+       "counts": false
+      }
+     ]
+    },
+    "paths": [
+     {
+      "key": "OVERSOLD_CONFIRMED",
+      "en": "Oversold + Agent 2 bottom signal",
+      "vi": "Quá bán + tín hiệu đáy Agent 2",
+      "pct": 22,
+      "criteria": [
+       {
+        "key": "oversold",
+        "en": "Oversold (4+ down sessions totalling ≤ −10%, or −12% in 5 sessions)",
+        "vi": "Quá bán (≥ 4 phiên giảm tổng ≤ −10%, hoặc −12% trong 5 phiên)",
+        "pct": 43,
+        "met": false,
+        "value_en": "closest in the last 10 sessions (2026-11-26): 2 down session(s) -3.6%, -1.5% in 5 sessions · a close ≤ 11,616 VND next session would qualify",
+        "value_vi": "gần nhất trong 10 phiên (2026-11-26): 2 phiên giảm -3.6%, -1.5% trong 5 phiên · đóng cửa ≤ 11,616 VND phiên tới sẽ đạt"
+       },
+       {
+        "key": "bottom_signal",
+        "en": "Agent 2 bottom signal after the slide (climax / no-supply / demand day)",
+        "vi": "Tín hiệu đáy Agent 2 sau nhịp giảm (cao trào bán / cạn cung / phiên cầu vào)",
+        "pct": 53,
+        "met": false,
+        "value_en": "demand day today: -0.4%, close at 71% of range, volume 0.7x (need ≥ +2%, ≥ 60%, ≥ 1.2x) - counts only once the stock is oversold",
+        "value_vi": "phiên cầu vào hôm nay: -0.4%, đóng cửa ở 71% biên độ, khối lượng 0.7 lần (cần ≥ +2%, ≥ 60%, ≥ 1,2 lần) - chỉ tính khi cổ phiếu đã quá bán",
+        "counts": false
+       }
+      ]
+     }
+    ],
+    "blockers": [],
+    "allowed": [
+     "OVERSOLD_CONFIRMED"
+    ],
+    "date": "2026-12-01"
+   }
   },
   {
    "symbol": "STB",
@@ -1724,7 +1980,71 @@
     "reason_en": "Foreigners net sold 404.3 bn VND over the last 20 sessions (-11.2% of trading value); last 5 sessions -30.3 bn (-4.6%). Net selling 3 sessions in a row. Foreigners make up 18.8% of this stock's trading. Measured on this market's history: after foreign distribution, stocks reached +5% before -7% in 34% of 6,539 cases vs 36% for all days (-1.9 pp). Not a reliable edge (needs ≥ +3 pp in both the full period and the last 12 months), so it is shown as information only - score unchanged.",
     "reason_vi": "Khối ngoại bán ròng 404,3 tỷ đồng trong 20 phiên gần nhất (-11,2% giá trị giao dịch); 5 phiên gần nhất -30,3 tỷ (-4,6%). Bán ròng 3 phiên liên tiếp. Khối ngoại chiếm 18,8% giao dịch của mã. Đo trên dữ liệu thị trường: sau khi khối ngoại xả, cổ phiếu chạm +5% trước -7% trong 34% của 6.539 trường hợp so với 36% của mọi ngày (-1,9 điểm %). Chưa phải lợi thế đáng tin (cần ≥ +3 điểm % cả toàn giai đoạn và 12 tháng gần nhất) nên chỉ để tham khảo - không cộng/trừ điểm."
    },
-   "rank": 5
+   "rank": 5,
+   "progress": {
+    "pct": 26,
+    "best": {
+     "key": "OVERSOLD_CONFIRMED",
+     "en": "Oversold + Agent 2 bottom signal",
+     "vi": "Quá bán + tín hiệu đáy Agent 2",
+     "pct": 26,
+     "criteria": [
+      {
+       "key": "oversold",
+       "en": "Oversold (4+ down sessions totalling ≤ −10%, or −12% in 5 sessions)",
+       "vi": "Quá bán (≥ 4 phiên giảm tổng ≤ −10%, hoặc −12% trong 5 phiên)",
+       "pct": 52,
+       "met": false,
+       "value_en": "closest in the last 10 sessions (2026-11-26): 3 down session(s) -3.0%, -2.1% in 5 sessions · a close ≤ 60,456 VND next session would qualify",
+       "value_vi": "gần nhất trong 10 phiên (2026-11-26): 3 phiên giảm -3.0%, -2.1% trong 5 phiên · đóng cửa ≤ 60,456 VND phiên tới sẽ đạt"
+      },
+      {
+       "key": "bottom_signal",
+       "en": "Agent 2 bottom signal after the slide (climax / no-supply / demand day)",
+       "vi": "Tín hiệu đáy Agent 2 sau nhịp giảm (cao trào bán / cạn cung / phiên cầu vào)",
+       "pct": 99,
+       "met": false,
+       "value_en": "demand day today: +4.2%, close at 86% of range, volume 2.2x (need ≥ +2%, ≥ 60%, ≥ 1.2x) - counts only once the stock is oversold",
+       "value_vi": "phiên cầu vào hôm nay: +4.2%, đóng cửa ở 86% biên độ, khối lượng 2.2 lần (cần ≥ +2%, ≥ 60%, ≥ 1,2 lần) - chỉ tính khi cổ phiếu đã quá bán",
+       "counts": false
+      }
+     ]
+    },
+    "paths": [
+     {
+      "key": "OVERSOLD_CONFIRMED",
+      "en": "Oversold + Agent 2 bottom signal",
+      "vi": "Quá bán + tín hiệu đáy Agent 2",
+      "pct": 26,
+      "criteria": [
+       {
+        "key": "oversold",
+        "en": "Oversold (4+ down sessions totalling ≤ −10%, or −12% in 5 sessions)",
+        "vi": "Quá bán (≥ 4 phiên giảm tổng ≤ −10%, hoặc −12% trong 5 phiên)",
+        "pct": 52,
+        "met": false,
+        "value_en": "closest in the last 10 sessions (2026-11-26): 3 down session(s) -3.0%, -2.1% in 5 sessions · a close ≤ 60,456 VND next session would qualify",
+        "value_vi": "gần nhất trong 10 phiên (2026-11-26): 3 phiên giảm -3.0%, -2.1% trong 5 phiên · đóng cửa ≤ 60,456 VND phiên tới sẽ đạt"
+       },
+       {
+        "key": "bottom_signal",
+        "en": "Agent 2 bottom signal after the slide (climax / no-supply / demand day)",
+        "vi": "Tín hiệu đáy Agent 2 sau nhịp giảm (cao trào bán / cạn cung / phiên cầu vào)",
+        "pct": 99,
+        "met": false,
+        "value_en": "demand day today: +4.2%, close at 86% of range, volume 2.2x (need ≥ +2%, ≥ 60%, ≥ 1.2x) - counts only once the stock is oversold",
+        "value_vi": "phiên cầu vào hôm nay: +4.2%, đóng cửa ở 86% biên độ, khối lượng 2.2 lần (cần ≥ +2%, ≥ 60%, ≥ 1,2 lần) - chỉ tính khi cổ phiếu đã quá bán",
+        "counts": false
+       }
+      ]
+     }
+    ],
+    "blockers": [],
+    "allowed": [
+     "OVERSOLD_CONFIRMED"
+    ],
+    "date": "2026-12-01"
+   }
   },
   {
    "symbol": "MSB",
@@ -2093,7 +2413,71 @@
     "reason_en": "Foreigners net sold 266.9 bn VND over the last 20 sessions (-10.1% of trading value); last 5 sessions -18.6 bn (-2.6%). Foreigners make up 12.5% of this stock's trading. Measured on this market's history: after foreign distribution, stocks reached +5% before -7% in 34% of 6,539 cases vs 36% for all days (-1.9 pp). Not a reliable edge (needs ≥ +3 pp in both the full period and the last 12 months), so it is shown as information only - score unchanged.",
     "reason_vi": "Khối ngoại bán ròng 266,9 tỷ đồng trong 20 phiên gần nhất (-10,1% giá trị giao dịch); 5 phiên gần nhất -18,6 tỷ (-2,6%). Khối ngoại chiếm 12,5% giao dịch của mã. Đo trên dữ liệu thị trường: sau khi khối ngoại xả, cổ phiếu chạm +5% trước -7% trong 34% của 6.539 trường hợp so với 36% của mọi ngày (-1,9 điểm %). Chưa phải lợi thế đáng tin (cần ≥ +3 điểm % cả toàn giai đoạn và 12 tháng gần nhất) nên chỉ để tham khảo - không cộng/trừ điểm."
    },
-   "rank": 6
+   "rank": 6,
+   "progress": {
+    "pct": 17,
+    "best": {
+     "key": "OVERSOLD_CONFIRMED",
+     "en": "Oversold + Agent 2 bottom signal",
+     "vi": "Quá bán + tín hiệu đáy Agent 2",
+     "pct": 17,
+     "criteria": [
+      {
+       "key": "oversold",
+       "en": "Oversold (4+ down sessions totalling ≤ −10%, or −12% in 5 sessions)",
+       "vi": "Quá bán (≥ 4 phiên giảm tổng ≤ −10%, hoặc −12% trong 5 phiên)",
+       "pct": 34,
+       "met": false,
+       "value_en": "closest in the last 10 sessions (2026-11-25): 2 down session(s) -1.8%, -0.6% in 5 sessions · a close ≤ 14,432 VND next session would qualify",
+       "value_vi": "gần nhất trong 10 phiên (2026-11-25): 2 phiên giảm -1.8%, -0.6% trong 5 phiên · đóng cửa ≤ 14,432 VND phiên tới sẽ đạt"
+      },
+      {
+       "key": "bottom_signal",
+       "en": "Agent 2 bottom signal after the slide (climax / no-supply / demand day)",
+       "vi": "Tín hiệu đáy Agent 2 sau nhịp giảm (cao trào bán / cạn cung / phiên cầu vào)",
+       "pct": 84,
+       "met": false,
+       "value_en": "demand day today: +1.2%, close at 83% of range, volume 1.1x (need ≥ +2%, ≥ 60%, ≥ 1.2x) - counts only once the stock is oversold",
+       "value_vi": "phiên cầu vào hôm nay: +1.2%, đóng cửa ở 83% biên độ, khối lượng 1.1 lần (cần ≥ +2%, ≥ 60%, ≥ 1,2 lần) - chỉ tính khi cổ phiếu đã quá bán",
+       "counts": false
+      }
+     ]
+    },
+    "paths": [
+     {
+      "key": "OVERSOLD_CONFIRMED",
+      "en": "Oversold + Agent 2 bottom signal",
+      "vi": "Quá bán + tín hiệu đáy Agent 2",
+      "pct": 17,
+      "criteria": [
+       {
+        "key": "oversold",
+        "en": "Oversold (4+ down sessions totalling ≤ −10%, or −12% in 5 sessions)",
+        "vi": "Quá bán (≥ 4 phiên giảm tổng ≤ −10%, hoặc −12% trong 5 phiên)",
+        "pct": 34,
+        "met": false,
+        "value_en": "closest in the last 10 sessions (2026-11-25): 2 down session(s) -1.8%, -0.6% in 5 sessions · a close ≤ 14,432 VND next session would qualify",
+        "value_vi": "gần nhất trong 10 phiên (2026-11-25): 2 phiên giảm -1.8%, -0.6% trong 5 phiên · đóng cửa ≤ 14,432 VND phiên tới sẽ đạt"
+       },
+       {
+        "key": "bottom_signal",
+        "en": "Agent 2 bottom signal after the slide (climax / no-supply / demand day)",
+        "vi": "Tín hiệu đáy Agent 2 sau nhịp giảm (cao trào bán / cạn cung / phiên cầu vào)",
+        "pct": 84,
+        "met": false,
+        "value_en": "demand day today: +1.2%, close at 83% of range, volume 1.1x (need ≥ +2%, ≥ 60%, ≥ 1.2x) - counts only once the stock is oversold",
+        "value_vi": "phiên cầu vào hôm nay: +1.2%, đóng cửa ở 83% biên độ, khối lượng 1.1 lần (cần ≥ +2%, ≥ 60%, ≥ 1,2 lần) - chỉ tính khi cổ phiếu đã quá bán",
+        "counts": false
+       }
+      ]
+     }
+    ],
+    "blockers": [],
+    "allowed": [
+     "OVERSOLD_CONFIRMED"
+    ],
+    "date": "2026-12-01"
+   }
   },
   {
    "symbol": "FRT",
@@ -2441,7 +2825,71 @@
     "reason_en": "Foreigners net bought 113.3 bn VND over the last 20 sessions (+12.7% of trading value); last 5 sessions +70.8 bn (+28.4%). Net buying 3 sessions in a row. Foreigners make up 37.5% of this stock's trading. Measured on this market's history: after foreign accumulation, stocks reached +5% before -7% in 39% of 3,931 cases vs 36% for all days (+2.6 pp). Not a reliable edge (needs ≥ +3 pp in both the full period and the last 12 months), so it is shown as information only - score unchanged.",
     "reason_vi": "Khối ngoại mua ròng 113,3 tỷ đồng trong 20 phiên gần nhất (+12,7% giá trị giao dịch); 5 phiên gần nhất +70,8 tỷ (+28,4%). Mua ròng 3 phiên liên tiếp. Khối ngoại chiếm 37,5% giao dịch của mã. Đo trên dữ liệu thị trường: sau khi khối ngoại gom, cổ phiếu chạm +5% trước -7% trong 39% của 3.931 trường hợp so với 36% của mọi ngày (+2,6 điểm %). Chưa phải lợi thế đáng tin (cần ≥ +3 điểm % cả toàn giai đoạn và 12 tháng gần nhất) nên chỉ để tham khảo - không cộng/trừ điểm."
    },
-   "rank": 7
+   "rank": 7,
+   "progress": {
+    "pct": 28,
+    "best": {
+     "key": "OVERSOLD_CONFIRMED",
+     "en": "Oversold + Agent 2 bottom signal",
+     "vi": "Quá bán + tín hiệu đáy Agent 2",
+     "pct": 28,
+     "criteria": [
+      {
+       "key": "oversold",
+       "en": "Oversold (4+ down sessions totalling ≤ −10%, or −12% in 5 sessions)",
+       "vi": "Quá bán (≥ 4 phiên giảm tổng ≤ −10%, hoặc −12% trong 5 phiên)",
+       "pct": 55,
+       "met": false,
+       "value_en": "closest in the last 10 sessions (2026-11-26): 2 down session(s) -6.1%, -6.5% in 5 sessions · a close ≤ 122,320 VND next session would qualify",
+       "value_vi": "gần nhất trong 10 phiên (2026-11-26): 2 phiên giảm -6.1%, -6.5% trong 5 phiên · đóng cửa ≤ 122,320 VND phiên tới sẽ đạt"
+      },
+      {
+       "key": "bottom_signal",
+       "en": "Agent 2 bottom signal after the slide (climax / no-supply / demand day)",
+       "vi": "Tín hiệu đáy Agent 2 sau nhịp giảm (cao trào bán / cạn cung / phiên cầu vào)",
+       "pct": 95,
+       "met": false,
+       "value_en": "demand day today: +2.0%, close at 100% of range, volume 1.0x (need ≥ +2%, ≥ 60%, ≥ 1.2x) - counts only once the stock is oversold",
+       "value_vi": "phiên cầu vào hôm nay: +2.0%, đóng cửa ở 100% biên độ, khối lượng 1.0 lần (cần ≥ +2%, ≥ 60%, ≥ 1,2 lần) - chỉ tính khi cổ phiếu đã quá bán",
+       "counts": false
+      }
+     ]
+    },
+    "paths": [
+     {
+      "key": "OVERSOLD_CONFIRMED",
+      "en": "Oversold + Agent 2 bottom signal",
+      "vi": "Quá bán + tín hiệu đáy Agent 2",
+      "pct": 28,
+      "criteria": [
+       {
+        "key": "oversold",
+        "en": "Oversold (4+ down sessions totalling ≤ −10%, or −12% in 5 sessions)",
+        "vi": "Quá bán (≥ 4 phiên giảm tổng ≤ −10%, hoặc −12% trong 5 phiên)",
+        "pct": 55,
+        "met": false,
+        "value_en": "closest in the last 10 sessions (2026-11-26): 2 down session(s) -6.1%, -6.5% in 5 sessions · a close ≤ 122,320 VND next session would qualify",
+        "value_vi": "gần nhất trong 10 phiên (2026-11-26): 2 phiên giảm -6.1%, -6.5% trong 5 phiên · đóng cửa ≤ 122,320 VND phiên tới sẽ đạt"
+       },
+       {
+        "key": "bottom_signal",
+        "en": "Agent 2 bottom signal after the slide (climax / no-supply / demand day)",
+        "vi": "Tín hiệu đáy Agent 2 sau nhịp giảm (cao trào bán / cạn cung / phiên cầu vào)",
+        "pct": 95,
+        "met": false,
+        "value_en": "demand day today: +2.0%, close at 100% of range, volume 1.0x (need ≥ +2%, ≥ 60%, ≥ 1.2x) - counts only once the stock is oversold",
+        "value_vi": "phiên cầu vào hôm nay: +2.0%, đóng cửa ở 100% biên độ, khối lượng 1.0 lần (cần ≥ +2%, ≥ 60%, ≥ 1,2 lần) - chỉ tính khi cổ phiếu đã quá bán",
+        "counts": false
+       }
+      ]
+     }
+    ],
+    "blockers": [],
+    "allowed": [
+     "OVERSOLD_CONFIRMED"
+    ],
+    "date": "2026-12-01"
+   }
   },
   {
    "symbol": "VC3",
@@ -2764,7 +3212,71 @@
     "reason_en": "Foreigners net bought 0.0 bn VND over the last 20 sessions (+0.0% of trading value); last 5 sessions +0.0 bn (+0.0%). Foreigners make up 0.0% of this stock's trading - too little for their flow to mean much. No clear foreign footprint - neither a reason to buy nor to avoid.",
     "reason_vi": "Khối ngoại mua ròng 0,0 tỷ đồng trong 20 phiên gần nhất (+0,0% giá trị giao dịch); 5 phiên gần nhất +0,0 tỷ (+0,0%). Khối ngoại chiếm 0,0% giao dịch của mã - quá ít để dòng tiền của họ có ý nghĩa. Không có dấu chân khối ngoại rõ ràng - không phải lý do để mua hay tránh."
    },
-   "rank": 8
+   "rank": 8,
+   "progress": {
+    "pct": 10,
+    "best": {
+     "key": "OVERSOLD_CONFIRMED",
+     "en": "Oversold + Agent 2 bottom signal",
+     "vi": "Quá bán + tín hiệu đáy Agent 2",
+     "pct": 10,
+     "criteria": [
+      {
+       "key": "oversold",
+       "en": "Oversold (4+ down sessions totalling ≤ −10%, or −12% in 5 sessions)",
+       "vi": "Quá bán (≥ 4 phiên giảm tổng ≤ −10%, hoặc −12% trong 5 phiên)",
+       "pct": 19,
+       "met": false,
+       "value_en": "closest in the last 10 sessions (2026-11-26): 1 down session(s) -1.3%, -0.4% in 5 sessions · a close ≤ 20,504 VND next session would qualify",
+       "value_vi": "gần nhất trong 10 phiên (2026-11-26): 1 phiên giảm -1.3%, -0.4% trong 5 phiên · đóng cửa ≤ 20,504 VND phiên tới sẽ đạt"
+      },
+      {
+       "key": "bottom_signal",
+       "en": "Agent 2 bottom signal after the slide (climax / no-supply / demand day)",
+       "vi": "Tín hiệu đáy Agent 2 sau nhịp giảm (cao trào bán / cạn cung / phiên cầu vào)",
+       "pct": 65,
+       "met": false,
+       "value_en": "demand day today: +0.8%, close at 100% of range, volume 0.6x (need ≥ +2%, ≥ 60%, ≥ 1.2x) - counts only once the stock is oversold",
+       "value_vi": "phiên cầu vào hôm nay: +0.8%, đóng cửa ở 100% biên độ, khối lượng 0.6 lần (cần ≥ +2%, ≥ 60%, ≥ 1,2 lần) - chỉ tính khi cổ phiếu đã quá bán",
+       "counts": false
+      }
+     ]
+    },
+    "paths": [
+     {
+      "key": "OVERSOLD_CONFIRMED",
+      "en": "Oversold + Agent 2 bottom signal",
+      "vi": "Quá bán + tín hiệu đáy Agent 2",
+      "pct": 10,
+      "criteria": [
+       {
+        "key": "oversold",
+        "en": "Oversold (4+ down sessions totalling ≤ −10%, or −12% in 5 sessions)",
+        "vi": "Quá bán (≥ 4 phiên giảm tổng ≤ −10%, hoặc −12% trong 5 phiên)",
+        "pct": 19,
+        "met": false,
+        "value_en": "closest in the last 10 sessions (2026-11-26): 1 down session(s) -1.3%, -0.4% in 5 sessions · a close ≤ 20,504 VND next session would qualify",
+        "value_vi": "gần nhất trong 10 phiên (2026-11-26): 1 phiên giảm -1.3%, -0.4% trong 5 phiên · đóng cửa ≤ 20,504 VND phiên tới sẽ đạt"
+       },
+       {
+        "key": "bottom_signal",
+        "en": "Agent 2 bottom signal after the slide (climax / no-supply / demand day)",
+        "vi": "Tín hiệu đáy Agent 2 sau nhịp giảm (cao trào bán / cạn cung / phiên cầu vào)",
+        "pct": 65,
+        "met": false,
+        "value_en": "demand day today: +0.8%, close at 100% of range, volume 0.6x (need ≥ +2%, ≥ 60%, ≥ 1.2x) - counts only once the stock is oversold",
+        "value_vi": "phiên cầu vào hôm nay: +0.8%, đóng cửa ở 100% biên độ, khối lượng 0.6 lần (cần ≥ +2%, ≥ 60%, ≥ 1,2 lần) - chỉ tính khi cổ phiếu đã quá bán",
+        "counts": false
+       }
+      ]
+     }
+    ],
+    "blockers": [],
+    "allowed": [
+     "OVERSOLD_CONFIRMED"
+    ],
+    "date": "2026-12-01"
+   }
   },
   {
    "symbol": "TCH",
@@ -3115,7 +3627,71 @@
     "reason_en": "Foreigners net bought 124.9 bn VND over the last 20 sessions (+4.7% of trading value); last 5 sessions +31.9 bn (+6.6%). Foreigners make up 11.3% of this stock's trading. Measured on this market's history: after foreign accumulation, stocks reached +5% before -7% in 39% of 3,931 cases vs 36% for all days (+2.6 pp). Not a reliable edge (needs ≥ +3 pp in both the full period and the last 12 months), so it is shown as information only - score unchanged.",
     "reason_vi": "Khối ngoại mua ròng 124,9 tỷ đồng trong 20 phiên gần nhất (+4,7% giá trị giao dịch); 5 phiên gần nhất +31,9 tỷ (+6,6%). Khối ngoại chiếm 11,3% giao dịch của mã. Đo trên dữ liệu thị trường: sau khi khối ngoại gom, cổ phiếu chạm +5% trước -7% trong 39% của 3.931 trường hợp so với 36% của mọi ngày (+2,6 điểm %). Chưa phải lợi thế đáng tin (cần ≥ +3 điểm % cả toàn giai đoạn và 12 tháng gần nhất) nên chỉ để tham khảo - không cộng/trừ điểm."
    },
-   "rank": 9
+   "rank": 9,
+   "progress": {
+    "pct": 44,
+    "best": {
+     "key": "OVERSOLD_CONFIRMED",
+     "en": "Oversold + Agent 2 bottom signal",
+     "vi": "Quá bán + tín hiệu đáy Agent 2",
+     "pct": 44,
+     "criteria": [
+      {
+       "key": "oversold",
+       "en": "Oversold (4+ down sessions totalling ≤ −10%, or −12% in 5 sessions)",
+       "vi": "Quá bán (≥ 4 phiên giảm tổng ≤ −10%, hoặc −12% trong 5 phiên)",
+       "pct": 88,
+       "met": false,
+       "value_en": "closest in the last 10 sessions (2026-11-26): 3 down session(s) -11.9%, -8.2% in 5 sessions · a close ≤ 10,780 VND next session would qualify",
+       "value_vi": "gần nhất trong 10 phiên (2026-11-26): 3 phiên giảm -11.9%, -8.2% trong 5 phiên · đóng cửa ≤ 10,780 VND phiên tới sẽ đạt"
+      },
+      {
+       "key": "bottom_signal",
+       "en": "Agent 2 bottom signal after the slide (climax / no-supply / demand day)",
+       "vi": "Tín hiệu đáy Agent 2 sau nhịp giảm (cao trào bán / cạn cung / phiên cầu vào)",
+       "pct": 11,
+       "met": false,
+       "value_en": "demand day today: -2.0%, close at 0% of range, volume 0.4x (need ≥ +2%, ≥ 60%, ≥ 1.2x) - counts only once the stock is oversold",
+       "value_vi": "phiên cầu vào hôm nay: -2.0%, đóng cửa ở 0% biên độ, khối lượng 0.4 lần (cần ≥ +2%, ≥ 60%, ≥ 1,2 lần) - chỉ tính khi cổ phiếu đã quá bán",
+       "counts": false
+      }
+     ]
+    },
+    "paths": [
+     {
+      "key": "OVERSOLD_CONFIRMED",
+      "en": "Oversold + Agent 2 bottom signal",
+      "vi": "Quá bán + tín hiệu đáy Agent 2",
+      "pct": 44,
+      "criteria": [
+       {
+        "key": "oversold",
+        "en": "Oversold (4+ down sessions totalling ≤ −10%, or −12% in 5 sessions)",
+        "vi": "Quá bán (≥ 4 phiên giảm tổng ≤ −10%, hoặc −12% trong 5 phiên)",
+        "pct": 88,
+        "met": false,
+        "value_en": "closest in the last 10 sessions (2026-11-26): 3 down session(s) -11.9%, -8.2% in 5 sessions · a close ≤ 10,780 VND next session would qualify",
+        "value_vi": "gần nhất trong 10 phiên (2026-11-26): 3 phiên giảm -11.9%, -8.2% trong 5 phiên · đóng cửa ≤ 10,780 VND phiên tới sẽ đạt"
+       },
+       {
+        "key": "bottom_signal",
+        "en": "Agent 2 bottom signal after the slide (climax / no-supply / demand day)",
+        "vi": "Tín hiệu đáy Agent 2 sau nhịp giảm (cao trào bán / cạn cung / phiên cầu vào)",
+        "pct": 11,
+        "met": false,
+        "value_en": "demand day today: -2.0%, close at 0% of range, volume 0.4x (need ≥ +2%, ≥ 60%, ≥ 1.2x) - counts only once the stock is oversold",
+        "value_vi": "phiên cầu vào hôm nay: -2.0%, đóng cửa ở 0% biên độ, khối lượng 0.4 lần (cần ≥ +2%, ≥ 60%, ≥ 1,2 lần) - chỉ tính khi cổ phiếu đã quá bán",
+        "counts": false
+       }
+      ]
+     }
+    ],
+    "blockers": [],
+    "allowed": [
+     "OVERSOLD_CONFIRMED"
+    ],
+    "date": "2026-12-01"
+   }
   },
   {
    "symbol": "CTD",
@@ -3455,7 +4031,71 @@
     "reason_en": "Foreigners net bought 256.0 bn VND over the last 20 sessions (+21.0% of trading value); last 5 sessions +61.3 bn (+23.1%). Net selling 2 sessions in a row. Foreigners make up 22.1% of this stock's trading. Measured on this market's history: after foreign accumulation, stocks reached +5% before -7% in 39% of 3,931 cases vs 36% for all days (+2.6 pp). Not a reliable edge (needs ≥ +3 pp in both the full period and the last 12 months), so it is shown as information only - score unchanged.",
     "reason_vi": "Khối ngoại mua ròng 256,0 tỷ đồng trong 20 phiên gần nhất (+21,0% giá trị giao dịch); 5 phiên gần nhất +61,3 tỷ (+23,1%). Bán ròng 2 phiên liên tiếp. Khối ngoại chiếm 22,1% giao dịch của mã. Đo trên dữ liệu thị trường: sau khi khối ngoại gom, cổ phiếu chạm +5% trước -7% trong 39% của 3.931 trường hợp so với 36% của mọi ngày (+2,6 điểm %). Chưa phải lợi thế đáng tin (cần ≥ +3 điểm % cả toàn giai đoạn và 12 tháng gần nhất) nên chỉ để tham khảo - không cộng/trừ điểm."
    },
-   "rank": 10
+   "rank": 10,
+   "progress": {
+    "pct": 38,
+    "best": {
+     "key": "OVERSOLD_CONFIRMED",
+     "en": "Oversold + Agent 2 bottom signal",
+     "vi": "Quá bán + tín hiệu đáy Agent 2",
+     "pct": 38,
+     "criteria": [
+      {
+       "key": "oversold",
+       "en": "Oversold (4+ down sessions totalling ≤ −10%, or −12% in 5 sessions)",
+       "vi": "Quá bán (≥ 4 phiên giảm tổng ≤ −10%, hoặc −12% trong 5 phiên)",
+       "pct": 77,
+       "met": false,
+       "value_en": "closest in the last 10 sessions (2026-12-01): 2 down session(s) -4.5%, -9.3% in 5 sessions · a close ≤ 59,576 VND next session would qualify",
+       "value_vi": "gần nhất trong 10 phiên (2026-12-01): 2 phiên giảm -4.5%, -9.3% trong 5 phiên · đóng cửa ≤ 59,576 VND phiên tới sẽ đạt"
+      },
+      {
+       "key": "bottom_signal",
+       "en": "Agent 2 bottom signal after the slide (climax / no-supply / demand day)",
+       "vi": "Tín hiệu đáy Agent 2 sau nhịp giảm (cao trào bán / cạn cung / phiên cầu vào)",
+       "pct": 23,
+       "met": false,
+       "value_en": "demand day today: -3.1%, close at 0% of range, volume 0.8x (need ≥ +2%, ≥ 60%, ≥ 1.2x) - counts only once the stock is oversold",
+       "value_vi": "phiên cầu vào hôm nay: -3.1%, đóng cửa ở 0% biên độ, khối lượng 0.8 lần (cần ≥ +2%, ≥ 60%, ≥ 1,2 lần) - chỉ tính khi cổ phiếu đã quá bán",
+       "counts": false
+      }
+     ]
+    },
+    "paths": [
+     {
+      "key": "OVERSOLD_CONFIRMED",
+      "en": "Oversold + Agent 2 bottom signal",
+      "vi": "Quá bán + tín hiệu đáy Agent 2",
+      "pct": 38,
+      "criteria": [
+       {
+        "key": "oversold",
+        "en": "Oversold (4+ down sessions totalling ≤ −10%, or −12% in 5 sessions)",
+        "vi": "Quá bán (≥ 4 phiên giảm tổng ≤ −10%, hoặc −12% trong 5 phiên)",
+        "pct": 77,
+        "met": false,
+        "value_en": "closest in the last 10 sessions (2026-12-01): 2 down session(s) -4.5%, -9.3% in 5 sessions · a close ≤ 59,576 VND next session would qualify",
+        "value_vi": "gần nhất trong 10 phiên (2026-12-01): 2 phiên giảm -4.5%, -9.3% trong 5 phiên · đóng cửa ≤ 59,576 VND phiên tới sẽ đạt"
+       },
+       {
+        "key": "bottom_signal",
+        "en": "Agent 2 bottom signal after the slide (climax / no-supply / demand day)",
+        "vi": "Tín hiệu đáy Agent 2 sau nhịp giảm (cao trào bán / cạn cung / phiên cầu vào)",
+        "pct": 23,
+        "met": false,
+        "value_en": "demand day today: -3.1%, close at 0% of range, volume 0.8x (need ≥ +2%, ≥ 60%, ≥ 1.2x) - counts only once the stock is oversold",
+        "value_vi": "phiên cầu vào hôm nay: -3.1%, đóng cửa ở 0% biên độ, khối lượng 0.8 lần (cần ≥ +2%, ≥ 60%, ≥ 1,2 lần) - chỉ tính khi cổ phiếu đã quá bán",
+        "counts": false
+       }
+      ]
+     }
+    ],
+    "blockers": [],
+    "allowed": [
+     "OVERSOLD_CONFIRMED"
+    ],
+    "date": "2026-12-01"
+   }
   }
  ],
  "rebounds": [],
