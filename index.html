@@ -55,14 +55,37 @@ details{margin-top:12px}summary{cursor:pointer;font-weight:600;color:var(--muted
 h2.sec{margin:30px 0 4px;font-size:20px}.evidence table.ev{min-width:820px}.evidence tr.sub td:first-child{color:var(--muted);padding-left:22px}
 ul.verdicts li{margin:6px 0}.guide{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:4px 14px 12px;margin:14px 0}
 .grid>*,.kpis>*,.ladder li>*{min-width:0}li,p{overflow-wrap:anywhere}.top>div{min-width:0}
-@media (max-width:720px){.grid{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.top h1{font-size:21px}
+.runbox{margin-top:6px}.runbtn{border:0;border-radius:999px;background:var(--acc);color:#fff;font:600 13px/1 inherit;padding:8px 14px;cursor:pointer}
+.runbtn:disabled{opacity:.55;cursor:default}.runst{font-size:12.5px;color:var(--muted);max-width:340px;margin-left:auto;margin-top:4px}
+.runsetup{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:10px;padding:10px 14px;margin:12px 0;font-size:14px}
+.runsetup input{width:100%;max-width:460px;padding:7px 9px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);font:13px monospace}
+.runsetup .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}.runsetup a{color:var(--acc)}
+@media (max-width:720px){.runst{margin-left:0}.grid{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.top h1{font-size:21px}
 .top>div:last-child{text-align:left!important}.ladder li{flex-wrap:wrap}.ladder .lv{min-width:60px}.card{padding:12px}}
 </style></head><body><div class="wrap">
 <div class="top"><div><h1>Ken<span>And</span>Stock</h1><p><span class="en" lang="en">Vietnam swing-trading picks · HOSE · HNX</span><span class="vi" lang="vi">Cổ phiếu lướt sóng Việt Nam · HOSE · HNX</span></p></div>
 <div style="text-align:right"><div class="lang" role="group" aria-label="Language / Ngôn ngữ">
 <button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="vi" aria-pressed="false">VI</button></div>
 <p><span class="en" lang="en">Data as of</span><span class="vi" lang="vi">Dữ liệu đóng cửa ngày</span> <b><span class="en" lang="en">2026-12-01</span><span class="vi" lang="vi">01/12/2026</span></b> <span class="en" lang="en">close</span><span class="vi" lang="vi"></span></p>
-<p><span class="en" lang="en">Generated</span><span class="vi" lang="vi">Cập nhật</span> <span class="en" lang="en">2026-12-01 19:52</span><span class="vi" lang="vi">01/12/2026 19:52</span></p></div></div>
+<p><span class="en" lang="en">Generated</span><span class="vi" lang="vi">Cập nhật</span> <span class="en" lang="en">2026-12-01 19:52</span><span class="vi" lang="vi">01/12/2026 19:52</span></p>
+<div id="runbox" class="runbox" hidden><button type="button" id="run-btn" class="runbtn">▶ <span class="en" lang="en">Run the agents now</span><span class="vi" lang="vi">Chạy lại các agent</span></button>
+<div id="run-status" class="runst" aria-live="polite"></div></div></div></div>
+<div id="run-setup" class="runsetup" hidden>
+<p style="margin:0"><span class="en"><b>Only the page owner can start a run.</b> One-time setup in this browser: create a GitHub
+<a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">fine-grained token</a>
+(Repository access: <i>Only select repositories</i> → <b class="run-repo"></b> · Permissions: <i>Issues → Read and write</i>) and paste it below.
+It is saved only in this browser, never on the page.</span><span class="vi"><b>Chỉ chủ trang mới chạy được.</b> Thiết lập một lần trên trình duyệt này:
+tạo <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">fine-grained token</a> GitHub
+(Repository access: <i>Only select repositories</i> → <b class="run-repo"></b> · Permissions: <i>Issues → Read and write</i>) rồi dán vào dưới đây.
+Token chỉ được lưu trong trình duyệt này, không bao giờ nằm trên trang.</span></p>
+<div class="row"><input id="run-token" type="password" autocomplete="off" placeholder="github_pat_..." aria-label="GitHub token">
+<button type="button" id="run-save" class="runbtn"><span class="en">Save &amp; run</span><span class="vi">Lưu &amp; chạy</span></button>
+<button type="button" id="run-cancel" class="runbtn" style="background:var(--chip);color:var(--fg)"><span class="en">Cancel</span><span class="vi">Hủy</span></button></div>
+<p class="muted" style="margin:8px 0 0"><span class="en">No token? <a id="run-issue-link" target="_blank" rel="noopener">Open the run request on GitHub</a>
+and press <i>Create</i> (signed in as the owner). Your PC must be on with <code>.\run.ps1 -Watch</code> enabled; a run takes about 20 minutes.</span>
+<span class="vi">Không có token? <a id="run-issue-link-vi" target="_blank" rel="noopener">Mở yêu cầu chạy trên GitHub</a> và bấm <i>Create</i>
+(đăng nhập bằng tài khoản chủ trang). Máy tính phải đang bật và đã bật <code>.\run.ps1 -Watch</code>; mỗi lượt chạy khoảng 20 phút.</span></p>
+</div>
 <div class="regime"><span class="en" lang="en">Market regime:</span><span class="vi" lang="vi">Xu hướng thị trường:</span> <b class="DOWNTREND"><span class="en" lang="en">DOWNTREND</span><span class="vi" lang="vi">GIẢM</span></b> — <span class="en" lang="en">VNINDEX 1,676.07 (-2.0% / 20 sessions).</span><span class="vi" lang="vi">VNINDEX 1.676,07 (-2,0% / 20 phiên).</span> <span class="en" lang="en">VNINDEX below MA50 - most breakouts fail; keep positions small or stay in cash.</span><span class="vi" lang="vi">VNINDEX dưới MA50 - phần lớn các nhịp bứt phá thất bại; giữ tỷ trọng nhỏ hoặc nắm giữ tiền mặt.</span>
 <br><span class="muted"><span class="en" lang="en">10 candidates from 130 stocks (VN100, HNX30) · 0 BUY now, 0 BUY ON TRIGGER, 10 WATCH · position sizes assume 100,000,000 VND capital.</span><span class="vi" lang="vi">10 mã ứng viên từ 130 cổ phiếu (VN100, HNX30) · 0 MUA ngay, 0 CHỜ TÍN HIỆU MUA, 10 THEO DÕI · tỷ trọng tính trên vốn 100.000.000 VND.</span></span>
 <br><span class="muted"><span class="en" lang="en">Policy &amp; macro news (2 days): 0 positive · 0 negative</span><span class="vi" lang="vi">Tin chính sách &amp; vĩ mô (2 ngày): 0 tích cực · 0 tiêu cực</span></span><ul class="cats"><li><span class="dot neu"></span><b><span class="en" lang="en">2026-12-01</span><span class="vi" lang="vi">01/12/2026</span></b> <a href="https://cafef.vn/pnj-doi-chinh-sach-tra-tien-khi-mua-lai-vang-kim-cuong-188261201134826357.chn" target="_blank" rel="noopener nofollow">PNJ đổi chính sách trả tiền khi mua lại vàng, kim cương</a> <span class="muted">(CafeF)</span></li><li><span class="dot neu"></span><b><span class="en" lang="en">2026-12-01</span><span class="vi" lang="vi">01/12/2026</span></b> <a href="https://vnexpress.net/bac-ninh-ha-noi-ha-tinh-dan-dau-giai-ngan-dau-tu-cong-5150586.html" target="_blank" rel="noopener nofollow">Bắc Ninh, Hà Nội, Hà Tĩnh dẫn đầu giải ngân đầu tư công</a> <span class="muted">(VnExpress)</span></li><li><span class="dot neu"></span><b><span class="en" lang="en">2026-11-30</span><span class="vi" lang="vi">30/11/2026</span></b> <a href="https://vnexpress.net/thu-tuong-singapore-khong-danh-doi-loi-ich-quoc-gia-de-doi-lay-thue-thap-hon-tu-my-5150691.html" target="_blank" rel="noopener nofollow">Thủ tướng Singapore: Không đánh đổi lợi ích quốc gia để đổi lấy thuế thấp hơn từ Mỹ</a> <span class="muted">(VnExpress)</span></li><li><span class="dot neu"></span><b><span class="en" lang="en">2026-11-30</span><span class="vi" lang="vi">30/11/2026</span></b> <a href="https://vnexpress.net/ngan-hang-van-cho-vay-lai-suat-binh-quan-vuot-10-mot-nam-5150533.html" target="_blank" rel="noopener nofollow">Ngân hàng vẫn cho vay lãi suất bình quân vượt 10% một năm</a> <span class="muted">(VnExpress)</span></li></ul>
@@ -530,5 +553,87 @@ ul.verdicts li{margin:6px 0}.guide{background:var(--card);border:1px solid var(-
   document.addEventListener('click', function(ev){
     var t=ev.target.closest && ev.target.closest('.lang button'); if(t){ set(t.getAttribute('data-l'), true); }
   });
+})();
+</script><script>
+(function(){
+  var m=location.hostname.match(/^([a-z0-9-]+)\.github\.io$/i), box=document.getElementById('runbox');
+  if(!m||!box) return;
+  var OWNER=m[1], REPO=location.pathname.split('/')[1]||(OWNER+'.github.io');
+  var API='https://api.github.com/repos/'+OWNER+'/'+REPO, TK='kenandstock-gh-token';
+  var btn=document.getElementById('run-btn'), st=document.getElementById('run-status'), setup=document.getElementById('run-setup');
+  var inp=document.getElementById('run-token'), timer=null, active=false;
+  box.hidden=false;
+  [].forEach.call(document.querySelectorAll('.run-repo'), function(e){ e.textContent=OWNER+'/'+REPO; });
+  var issueUrl='https://github.com/'+OWNER+'/'+REPO+'/issues/new?title='+encodeURIComponent('[run] Run the agents')+
+    '&body='+encodeURIComponent('Run requested from the KenAndStock page. The watcher on the owner\'s PC picks this up.');
+  ['run-issue-link','run-issue-link-vi'].forEach(function(id){ var a=document.getElementById(id); if(a){ a.href=issueUrl; a.onclick=function(){ active=true; setup.hidden=true; later(20000); }; } });
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function bi(en,vi){ return '<span class="en">'+en+'</span><span class="vi">'+vi+'</span>'; }
+  function tok(){ try{ return localStorage.getItem(TK)||''; }catch(e){ return ''; } }
+  function hdr(){ var h={'Accept':'application/vnd.github+json'}, t=tok(); if(t) h.Authorization='Bearer '+t; return h; }
+  function mins(iso){ return Math.max(0, Math.round((Date.now()-new Date(iso).getTime())/60000)); }
+  function ago(iso){ var n=mins(iso); return [n<1?'just now':n+' min ago', n<1?'vừa xong':n+' phút trước']; }
+  function show(h){ st.innerHTML=h; }
+  function later(ms){ clearTimeout(timer); timer=setTimeout(poll, ms); }
+  function poll(){
+    fetch(API+'/issues?state=all&creator='+OWNER+'&per_page=10&sort=created&direction=desc', {headers:hdr(), cache:'no-store'})
+    .then(function(r){ if(!r.ok) throw r.status; return r.json(); })
+    .then(function(list){
+      var it=list.filter(function(x){ return !x.pull_request && /^\[run\]/i.test(x.title); })[0];
+      if(!it){ show(''); btn.disabled=false; if(active) later(20000); return; }
+      if(it.state==='open'){
+        active=true; btn.disabled=true; var a=ago(it.created_at);
+        if(it.comments===0){
+          var late=mins(it.created_at)>=3;
+          show(bi('⏳ Queued '+a[0]+' - waiting for the PC'+(late?'. Still waiting? The PC must be on with <code>.\\run.ps1 -Watch</code>.':'.'),
+                  '⏳ Đã xếp hàng '+a[1]+' - chờ máy tính'+(late?'. Vẫn chờ? Máy tính phải đang bật và đã bật <code>.\\run.ps1 -Watch</code>.':'.')));
+        } else {
+          show(bi('⚙️ Agents running on the PC (requested '+a[0]+', about 20 min). This page reloads when done.',
+                  '⚙️ Các agent đang chạy trên máy tính (yêu cầu '+a[1]+', khoảng 20 phút). Trang sẽ tự tải lại khi xong.'));
+        }
+        later(30000); return;
+      }
+      btn.disabled=false;
+      fetch(it.comments_url+'?per_page=100', {headers:hdr(), cache:'no-store'}).then(function(r){ return r.ok?r.json():[]; }).then(function(cs){
+        cs=cs.filter(function(c){ return c.user && c.user.login.toLowerCase()===OWNER.toLowerCase(); });  // anyone can comment on a public repo
+        var last=(cs.length? cs[cs.length-1].body : '').split('\n'), a=ago(it.closed_at);
+        var res=bi(esc(last[0]||'Finished'), esc(last[1]||last[0]||'Đã xong'));
+        if(active){
+          show(res+' '+bi('Reloading…','Đang tải lại…'));
+          setTimeout(function(){ location.replace(location.pathname+'?v='+Date.now()+location.hash); }, 15000);
+        } else {
+          show(bi('Last run '+a[0]+': ','Lượt chạy gần nhất '+a[1]+': ')+res);
+        }
+        active=false;
+      });
+    })
+    .catch(function(e){ show(bi('Could not read the run status ('+esc(e)+').','Không đọc được trạng thái chạy ('+esc(e)+').')); if(active) later(60000); });
+  }
+  function request(){
+    btn.disabled=true; show(bi('Sending the request…','Đang gửi yêu cầu…'));
+    var h=hdr(); h['Content-Type']='application/json';
+    fetch(API+'/issues', {method:'POST', headers:h, body:JSON.stringify({title:'[run] Run the agents '+new Date().toISOString(),
+      body:'Run requested from the KenAndStock page. The watcher on the owner\'s PC picks this up.'})})
+    .then(function(r){
+      if(r.status===401||r.status===403||r.status===404||r.status===410){
+        try{ localStorage.removeItem(TK); }catch(e){}
+        btn.disabled=false; setup.hidden=false;
+        show(bi('GitHub rejected the token (HTTP '+r.status+'). Check it has Issues: Read and write on '+esc(OWNER+'/'+REPO)+'.',
+                'GitHub từ chối token (HTTP '+r.status+'). Kiểm tra token có quyền Issues: Read and write trên '+esc(OWNER+'/'+REPO)+'.'));
+        return;
+      }
+      if(!r.ok) throw r.status;
+      active=true; later(1500);
+    })
+    .catch(function(e){ btn.disabled=false; show(bi('Request failed ('+esc(e)+').','Gửi yêu cầu thất bại ('+esc(e)+').')); });
+  }
+  btn.addEventListener('click', function(){ if(tok()) request(); else { setup.hidden=false; inp.focus(); } });
+  document.getElementById('run-save').addEventListener('click', function(){
+    var t=inp.value.trim(); if(!t){ inp.focus(); return; }
+    try{ localStorage.setItem(TK, t); }catch(e){}
+    inp.value=''; setup.hidden=true; request();
+  });
+  document.getElementById('run-cancel').addEventListener('click', function(){ setup.hidden=true; });
+  poll();
 })();
 </script></body></html>
