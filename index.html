@@ -78,6 +78,7 @@ It is saved only in this browser, never on the page.</span><span class="vi"><b>C
 tạo <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">fine-grained token</a> GitHub
 (Repository access: <i>Only select repositories</i> → <b class="run-repo"></b> · Permissions: <i>Issues → Read and write</i>) rồi dán vào dưới đây.
 Token chỉ được lưu trong trình duyệt này, không bao giờ nằm trên trang.</span></p>
+<p id="run-err" class="warn-t" style="margin:8px 0 0;font-weight:600" hidden></p>
 <div class="row"><input id="run-token" type="password" autocomplete="off" placeholder="github_pat_..." aria-label="GitHub token">
 <button type="button" id="run-save" class="runbtn"><span class="en">Save &amp; run</span><span class="vi">Lưu &amp; chạy</span></button>
 <button type="button" id="run-cancel" class="runbtn" style="background:var(--chip);color:var(--fg)"><span class="en">Cancel</span><span class="vi">Hủy</span></button></div>
@@ -618,8 +619,9 @@ and press <i>Create</i> (signed in as the owner). Your PC must be on with <code>
       if(r.status===401||r.status===403||r.status===404||r.status===410){
         try{ localStorage.removeItem(TK); }catch(e){}
         btn.disabled=false; setup.hidden=false;
-        show(bi('GitHub rejected the token (HTTP '+r.status+'). Check it has Issues: Read and write on '+esc(OWNER+'/'+REPO)+'.',
-                'GitHub từ chối token (HTTP '+r.status+'). Kiểm tra token có quyền Issues: Read and write trên '+esc(OWNER+'/'+REPO)+'.'));
+        var msg=bi('⚠ GitHub rejected the token (HTTP '+r.status+'). '+(r.status===403?'It has no permission to create issues: edit the token on GitHub, set Permissions → Issues → <b>Read and write</b> for '+esc(OWNER+'/'+REPO)+', save, then paste it again.':'The token is invalid or expired - create a new one.'),
+                   '⚠ GitHub từ chối token (HTTP '+r.status+'). '+(r.status===403?'Token chưa có quyền tạo issue: sửa token trên GitHub, đặt Permissions → Issues → <b>Read and write</b> cho '+esc(OWNER+'/'+REPO)+', lưu lại rồi dán lại.':'Token không hợp lệ hoặc đã hết hạn - hãy tạo token mới.'));
+        show(msg); var er=document.getElementById('run-err'); er.innerHTML=msg; er.hidden=false; setup.scrollIntoView({block:'center'});
         return;
       }
       if(!r.ok) throw r.status;
@@ -631,7 +633,7 @@ and press <i>Create</i> (signed in as the owner). Your PC must be on with <code>
   document.getElementById('run-save').addEventListener('click', function(){
     var t=inp.value.trim(); if(!t){ inp.focus(); return; }
     try{ localStorage.setItem(TK, t); }catch(e){}
-    inp.value=''; setup.hidden=true; request();
+    inp.value=''; setup.hidden=true; document.getElementById('run-err').hidden=true; request();
   });
   document.getElementById('run-cancel').addEventListener('click', function(){ setup.hidden=true; });
   poll();
