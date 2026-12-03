@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T20:11",
+ "generated_at": "2026-12-03T13:43",
  "data_as_of": "2026-12-02",
  "vnstock_tier": "free",
  "capital_vnd": 100000000.0,
@@ -198,6 +198,11 @@
       "text": "Q4/2026 results due ~20 Jan - 14 Feb 2027 (20-45 days after quarter end)"
      },
      {
+      "date": "2026-12-17",
+      "tone": "neutral",
+      "text": "Market calendar: VN30 futures expiry - index-heavy stocks often swing harder around it."
+     },
+     {
       "date": "",
       "tone": "positive",
       "text": "Technical: a close above 152,800 VND on volume >= 1.5x average opens the way to the next level."
@@ -208,10 +213,10 @@
      "sessions_high": 25,
      "t2_sessions_low": 14,
      "t2_sessions_high": 35,
-     "until_about": "2027-01-20",
+     "until_about": "2027-01-21",
      "pace_vnd_per_session": 239,
      "atr14": 4343,
-     "text": "T1 in ~10-25 sessions, T2 in ~14-35 sessions (trend pace +239 VND/session, daily range ~4,343 VND). Plan to exit or reassess by ~2027-01-20. Minimum hold T+2.5 (settlement)."
+     "text": "T1 in ~10-25 sessions, T2 in ~14-35 sessions (trend pace +239 VND/session, daily range ~4,343 VND). Plan to exit or reassess by ~2027-01-21. Minimum hold T+2.5 (settlement)."
     },
     "reversal": [
      {
@@ -594,6 +599,11 @@
       "text": "Q4/2026 results due ~20 Jan - 14 Feb 2027 (20-45 days after quarter end)"
      },
      {
+      "date": "2026-12-17",
+      "tone": "neutral",
+      "text": "Market calendar: VN30 futures expiry - index-heavy stocks often swing harder around it."
+     },
+     {
       "date": "",
       "tone": "positive",
       "text": "Technical: a close above 97,500 VND on volume >= 1.5x average opens the way to the next level."
@@ -604,10 +614,10 @@
      "sessions_high": 10,
      "t2_sessions_low": 12,
      "t2_sessions_high": 29,
-     "until_about": "2027-01-12",
+     "until_about": "2027-01-13",
      "pace_vnd_per_session": 190,
      "atr14": 2329,
-     "text": "T1 in ~4-10 sessions, T2 in ~12-29 sessions (trend pace +190 VND/session, daily range ~2,329 VND). Plan to exit or reassess by ~2027-01-12. Minimum hold T+2.5 (settlement)."
+     "text": "T1 in ~4-10 sessions, T2 in ~12-29 sessions (trend pace +190 VND/session, daily range ~2,329 VND). Plan to exit or reassess by ~2027-01-13. Minimum hold T+2.5 (settlement)."
     },
     "reversal": [
      {
@@ -997,6 +1007,11 @@
       "text": "Q4/2026 results due ~20 Jan - 14 Feb 2027 (20-45 days after quarter end)"
      },
      {
+      "date": "2026-12-17",
+      "tone": "neutral",
+      "text": "Market calendar: VN30 futures expiry - index-heavy stocks often swing harder around it."
+     },
+     {
       "date": "",
       "tone": "positive",
       "text": "Technical: a close above 16,550 VND on volume >= 1.5x average opens the way to the next level."
@@ -1007,10 +1022,10 @@
      "sessions_high": 9,
      "t2_sessions_low": 10,
      "t2_sessions_high": 24,
-     "until_about": "2027-01-05",
+     "until_about": "2027-01-06",
      "pace_vnd_per_session": 23,
      "atr14": 486,
-     "text": "T1 in ~4-9 sessions, T2 in ~10-24 sessions (trend pace +23 VND/session, daily range ~486 VND). Plan to exit or reassess by ~2027-01-05. Minimum hold T+2.5 (settlement)."
+     "text": "T1 in ~4-9 sessions, T2 in ~10-24 sessions (trend pace +23 VND/session, daily range ~486 VND). Plan to exit or reassess by ~2027-01-06. Minimum hold T+2.5 (settlement)."
     },
     "reversal": [
      {
@@ -1405,6 +1420,11 @@
       "text": "Q4/2026 results due ~20 Jan - 14 Feb 2027 (20-45 days after quarter end)"
      },
      {
+      "date": "2026-12-17",
+      "tone": "neutral",
+      "text": "Market calendar: VN30 futures expiry - index-heavy stocks often swing harder around it."
+     },
+     {
       "date": "",
       "tone": "positive",
       "text": "Technical: a close above 59,900 VND on volume >= 1.5x average opens the way to the next level."
@@ -1415,10 +1435,10 @@
      "sessions_high": 8,
      "t2_sessions_low": 12,
      "t2_sessions_high": 30,
-     "until_about": "2027-01-13",
+     "until_about": "2027-01-14",
      "pace_vnd_per_session": 56,
      "atr14": 1407,
-     "text": "T1 in ~3-8 sessions, T2 in ~12-30 sessions (trend pace +56 VND/session, daily range ~1,407 VND). Plan to exit or reassess by ~2027-01-13. Minimum hold T+2.5 (settlement)."
+     "text": "T1 in ~3-8 sessions, T2 in ~12-30 sessions (trend pace +56 VND/session, daily range ~1,407 VND). Plan to exit or reassess by ~2027-01-14. Minimum hold T+2.5 (settlement)."
     },
     "reversal": [
      {
@@ -1813,6 +1833,11 @@
       "text": "Q4/2026 results due ~20 Jan - 14 Feb 2027 (20-45 days after quarter end)"
      },
      {
+      "date": "2026-12-17",
+      "tone": "neutral",
+      "text": "Market calendar: VN30 futures expiry - index-heavy stocks often swing harder around it."
+     },
+     {
       "date": "",
       "tone": "positive",
       "text": "Technical: a close above 23,770 VND on volume >= 1.5x average opens the way to the next level."
@@ -1823,10 +1848,10 @@
      "sessions_high": 8,
      "t2_sessions_low": 12,
      "t2_sessions_high": 30,
-     "until_about": "2027-01-13",
+     "until_about": "2027-01-14",
      "pace_vnd_per_session": 50,
      "atr14": 554,
-     "text": "T1 in ~3-8 sessions, T2 in ~12-30 sessions (trend pace +50 VND/session, daily range ~554 VND). Plan to exit or reassess by ~2027-01-13. Minimum hold T+2.5 (settlement)."
+     "text": "T1 in ~3-8 sessions, T2 in ~12-30 sessions (trend pace +50 VND/session, daily range ~554 VND). Plan to exit or reassess by ~2027-01-14. Minimum hold T+2.5 (settlement)."
     },
     "reversal": [
      {
@@ -2218,6 +2243,11 @@
       "text": "Q4/2026 results due ~20 Jan - 14 Feb 2027 (20-45 days after quarter end)"
      },
      {
+      "date": "2026-12-17",
+      "tone": "neutral",
+      "text": "Market calendar: VN30 futures expiry - index-heavy stocks often swing harder around it."
+     },
+     {
       "date": "",
       "tone": "positive",
       "text": "Technical: a close above 13,300 VND on volume >= 1.5x average opens the way to the next level."
@@ -2228,10 +2258,10 @@
      "sessions_high": 9,
      "t2_sessions_low": 10,
      "t2_sessions_high": 25,
-     "until_about": "2027-01-06",
+     "until_about": "2027-01-07",
      "pace_vnd_per_session": 53,
      "atr14": 393,
-     "text": "T1 in ~4-9 sessions, T2 in ~10-25 sessions (trend pace +53 VND/session, daily range ~393 VND). Plan to exit or reassess by ~2027-01-06. Minimum hold T+2.5 (settlement)."
+     "text": "T1 in ~4-9 sessions, T2 in ~10-25 sessions (trend pace +53 VND/session, daily range ~393 VND). Plan to exit or reassess by ~2027-01-07. Minimum hold T+2.5 (settlement)."
     },
     "reversal": [
      {
@@ -2583,7 +2613,7 @@
    "sentiment": {
     "SENTIMENT": "INSUFFICIENT_DATA",
     "advice": "Too few posts to judge crowd mood.",
-    "posts_scored": 3,
+    "posts_scored": 0,
     "hype_post_share_pct": 0.0,
     "fear_post_share_pct": 0.0,
     "f319_threads": 0,
@@ -2653,6 +2683,11 @@
       "text": "Q4/2026 results due ~20 Jan - 14 Feb 2027 (20-45 days after quarter end)"
      },
      {
+      "date": "2026-12-17",
+      "tone": "neutral",
+      "text": "Market calendar: VN30 futures expiry - index-heavy stocks often swing harder around it."
+     },
+     {
       "date": "",
       "tone": "positive",
       "text": "Technical: a close above 16,600 VND on volume >= 1.5x average opens the way to the next level."
@@ -2663,10 +2698,10 @@
      "sessions_high": 11,
      "t2_sessions_low": 14,
      "t2_sessions_high": 35,
-     "until_about": "2027-01-20",
+     "until_about": "2027-01-21",
      "pace_vnd_per_session": 0,
      "atr14": 332,
-     "text": "T1 in ~5-11 sessions, T2 in ~14-35 sessions (trend pace +0 VND/session, daily range ~332 VND). Plan to exit or reassess by ~2027-01-20. Minimum hold T+2.5 (settlement)."
+     "text": "T1 in ~5-11 sessions, T2 in ~14-35 sessions (trend pace +0 VND/session, daily range ~332 VND). Plan to exit or reassess by ~2027-01-21. Minimum hold T+2.5 (settlement)."
     },
     "reversal": [
      {
@@ -2790,6 +2825,13 @@
    },
    "expert_calls": [],
    "news": [
+    {
+     "date": "2026-12-03",
+     "source": "Vietstock",
+     "title": "HDB và MSB ghi nhận giao dịch thỏa thuận tổng gần 2,000 tỷ đầu tháng 12",
+     "link": "http://vietstock.vn/2026/12/hdb-va-msb-ghi-nhan-giao-dich-thoa-thuan-tong-gan-2000-ty-dau-thang-12-830-1520236.htm",
+     "tone": "neutral"
+    },
     {
      "date": "2026-12-01",
      "source": "VnExpress",
@@ -3072,6 +3114,11 @@
       "text": "Q4/2026 results due ~20 Jan - 14 Feb 2027 (20-45 days after quarter end)"
      },
      {
+      "date": "2026-12-17",
+      "tone": "neutral",
+      "text": "Market calendar: VN30 futures expiry - index-heavy stocks often swing harder around it."
+     },
+     {
       "date": "",
       "tone": "positive",
       "text": "Technical: a close above 12,590 VND on volume >= 1.5x average opens the way to the next level."
@@ -3082,10 +3129,10 @@
      "sessions_high": 9,
      "t2_sessions_low": 8,
      "t2_sessions_high": 18,
-     "until_about": "2026-12-28",
+     "until_about": "2026-12-29",
      "pace_vnd_per_session": 0,
      "atr14": 511,
-     "text": "T1 in ~4-9 sessions, T2 in ~8-18 sessions (trend pace +0 VND/session, daily range ~511 VND). Plan to exit or reassess by ~2026-12-28. Minimum hold T+2.5 (settlement)."
+     "text": "T1 in ~4-9 sessions, T2 in ~8-18 sessions (trend pace +0 VND/session, daily range ~511 VND). Plan to exit or reassess by ~2026-12-29. Minimum hold T+2.5 (settlement)."
     },
     "reversal": [
      {
@@ -3479,6 +3526,11 @@
       "text": "Q4/2026 results due ~20 Jan - 14 Feb 2027 (20-45 days after quarter end)"
      },
      {
+      "date": "2026-12-17",
+      "tone": "neutral",
+      "text": "Market calendar: VN30 futures expiry - index-heavy stocks often swing harder around it."
+     },
+     {
       "date": "",
       "tone": "positive",
       "text": "Technical: a close above 68,400 VND on volume >= 1.5x average opens the way to the next level."
@@ -3489,10 +3541,10 @@
      "sessions_high": 9,
      "t2_sessions_low": 7,
      "t2_sessions_high": 18,
-     "until_about": "2026-12-28",
+     "until_about": "2026-12-29",
      "pace_vnd_per_session": 0,
      "atr14": 2814,
-     "text": "T1 in ~4-9 sessions, T2 in ~7-18 sessions (trend pace +0 VND/session, daily range ~2,814 VND). Plan to exit or reassess by ~2026-12-28. Minimum hold T+2.5 (settlement)."
+     "text": "T1 in ~4-9 sessions, T2 in ~7-18 sessions (trend pace +0 VND/session, daily range ~2,814 VND). Plan to exit or reassess by ~2026-12-29. Minimum hold T+2.5 (settlement)."
     },
     "reversal": [
      {
@@ -3869,6 +3921,11 @@
       "text": "Q4/2026 results due ~20 Jan - 14 Feb 2027 (20-45 days after quarter end)"
      },
      {
+      "date": "2026-12-17",
+      "tone": "neutral",
+      "text": "Market calendar: VN30 futures expiry - index-heavy stocks often swing harder around it."
+     },
+     {
       "date": "",
       "tone": "positive",
       "text": "Technical: a close above 23,800 VND on volume >= 1.5x average opens the way to the next level."
@@ -3879,10 +3936,10 @@
      "sessions_high": 14,
      "t2_sessions_low": 18,
      "t2_sessions_high": 45,
-     "until_about": "2027-02-03",
+     "until_about": "2027-02-04",
      "pace_vnd_per_session": 9,
      "atr14": 379,
-     "text": "T1 in ~6-14 sessions, T2 in ~18-45 sessions (trend pace +9 VND/session, daily range ~379 VND). Plan to exit or reassess by ~2027-02-03. Minimum hold T+2.5 (settlement)."
+     "text": "T1 in ~6-14 sessions, T2 in ~18-45 sessions (trend pace +9 VND/session, daily range ~379 VND). Plan to exit or reassess by ~2027-02-04. Minimum hold T+2.5 (settlement)."
     },
     "reversal": [
      {
@@ -4016,11 +4073,11 @@
    "foreign": {
     "label": "LOW_PARTICIPATION",
     "score_adj": 0,
-    "net5_bn": -0.9,
-    "net20_bn": -0.9,
-    "net5_pct": -0.7,
-    "net20_pct": -0.1,
-    "participation_pct": 0.1,
+    "net5_bn": -0.0,
+    "net20_bn": -0.0,
+    "net5_pct": -0.0,
+    "net20_pct": -0.0,
+    "participation_pct": 0.0,
     "streak": -1,
     "flow_date": "2026-12-02",
     "last10_net_bn": [
@@ -4033,10 +4090,10 @@
      0.0,
      -0.0,
      0.0,
-     -0.9
+     -0.0
     ],
-    "reason_en": "Foreigners net sold 0.9 bn VND over the last 20 sessions (-0.1% of trading value); last 5 sessions -0.9 bn (-0.7%). Foreigners make up 0.1% of this stock's trading - too little for their flow to mean much. No clear foreign footprint - neither a reason to buy nor to avoid.",
-    "reason_vi": "Khối ngoại bán ròng 0,9 tỷ đồng trong 20 phiên gần nhất (-0,1% giá trị giao dịch); 5 phiên gần nhất -0,9 tỷ (-0,7%). Khối ngoại chiếm 0,1% giao dịch của mã - quá ít để dòng tiền của họ có ý nghĩa. Không có dấu chân khối ngoại rõ ràng - không phải lý do để mua hay tránh."
+    "reason_en": "Foreigners net bought 0.0 bn VND over the last 20 sessions (-0.0% of trading value); last 5 sessions -0.0 bn (-0.0%). Foreigners make up 0.0% of this stock's trading - too little for their flow to mean much. No clear foreign footprint - neither a reason to buy nor to avoid.",
+    "reason_vi": "Khối ngoại mua ròng 0,0 tỷ đồng trong 20 phiên gần nhất (-0,0% giá trị giao dịch); 5 phiên gần nhất -0,0 tỷ (-0,0%). Khối ngoại chiếm 0,0% giao dịch của mã - quá ít để dòng tiền của họ có ý nghĩa. Không có dấu chân khối ngoại rõ ràng - không phải lý do để mua hay tránh."
    },
    "rank": 10,
    "progress": {
@@ -6440,17 +6497,24 @@
  },
  "news": {
   "fetched": 180,
-  "new": 88,
+  "new": 50,
   "errors": {},
-  "items": 473,
+  "items": 523,
   "since": "2026-11-10",
-  "days": 17,
+  "days": 18,
   "needed_days": 60,
   "ready": false,
   "market": {
-   "positive": 0,
+   "positive": 1,
    "negative": 0,
    "items": [
+    {
+     "date": "2026-12-03",
+     "source": "Tin nhanh chứng khoán",
+     "title": "Hút vốn dài hạn hậu nâng hạng thị trường",
+     "link": "https://www.tinnhanhchungkhoan.vn/hut-von-dai-han-hau-nang-hang-thi-truong-post402263.html",
+     "tone": "positive"
+    },
     {
      "date": "2026-12-02",
      "source": "Tin nhanh chứng khoán",
@@ -6470,13 +6534,6 @@
      "source": "VnExpress",
      "title": "Các địa phương giải ngân đầu tư công ra sao?",
      "link": "https://vnexpress.net/cac-dia-phuong-giai-ngan-dau-tu-cong-ra-sao-5150882.html",
-     "tone": "neutral"
-    },
-    {
-     "date": "2026-12-01",
-     "source": "CafeF",
-     "title": "PNJ đổi chính sách trả tiền khi mua lại vàng, kim cương",
-     "link": "https://cafef.vn/pnj-doi-chinh-sach-tra-tien-khi-mua-lai-vang-kim-cuong-188261201134826357.chn",
      "tone": "neutral"
     }
    ]
